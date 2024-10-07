@@ -3,34 +3,50 @@
 ## Definición de la empresa de desarrollo software
 La empresa de desarrollo está conformada por 4 estudiantes de las UEX que se dedicarán en dicho proyecto a hacer una planificación y desarrollo de una aplicación que sigue los pasos de desarrollo de la famosa aplicación “Netflix”. Dicha empresa está bajo acuerdo de un contrato donde se especifica el tiempo que se dedicará al proyecto o las medidas que se tomarán en caso de que no se cumpla.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Definición del equipo de trabajo
 
 **Product Owner:**
 
 El encargado de gestionar las tareas pendientes del equipo de trabajo será **Alejandro Bofill**, pues se enfocará en maximizar el valor del producto y representar los intereses del cliente, priorizando las historias de usuario, siendo este el coordinador principal entre el equipo de desarrollo y las partes interesadas (stakeholders). Además, asegurará que el equipo esté trabajando correctamente en el desarrollo del trabajo.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 **Scrum Master:**
 
 Esta tarea la realizará **Francisco Moreno**, pues se encargará de garantizar que se implemente correctamente el modelo de trabajo elegido, que en este caso es **SCRUM**. Por lo que ayudará al equipo a eliminar obstáculos y mejorar en cada Sprint. También actúa como coordinador entre el Product Owner y los desarrolladores tanto senior como junior.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 **Desarrollador senior:**
 
 De esta tarea se encargará **Antonio Jesús Sánchez**, pues tomará las decisiones clave sobre la arquitectura y diseño de software, asegurando que se sigan buenas prácticas de desarrollo, como pruebas automatizadas o revisiones de código. Este se encargará de identificar posibles fallos del proyecto en fases tempranas. Además, ayuda y apoya al desarrollador junior con sus tareas.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 **Desarrollador junior:**
 
 De esta tarea se encargará **Álvaro Hidalgo**, pues implementará las características del producto asignadas en cada Sprint, como puede ser escribir código o corregir errores. También colaborará con el desarrollador senior en lo que haga falta. Además, realizará las pruebas necesarias para que el código esté correctamente implementado.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Identificación del proceso de desarrollo a seguir
 En nuestro caso, hemos escogido **SCRUM** como proceso de desarrollo a seguir. Hemos escogido esta metodología ya que es una de las más utilizadas a día de hoy por los equipos de desarrollo empresariales. Consideramos que acostumbrarnos a trabajar utilizando esta metodología nos puede venir bien para nuestra vida laboral, ya que al ser de las más utilizadas es probable que debamos llevarla a cabo algún día. Por otra parte, creemos también que nos puede beneficiar a la hora de realizar el desarrollo, permitiéndonos realizarlo en base a pequeños objetivos cada semana, y no en base a una gran planificación previa, la cual puede conllevar gran cantidad de esfuerzo y además sufrir cambios durante la implementación debido a imprevistos.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Definición del proceso de desarrollo
 **SCRUM** es una metodología ágil que ofrece varias ventajas clave en el desarrollo de software. Su enfoque en ciclos cortos (sprints) permite una entrega rápida y continua de valor, lo que facilita la adaptación a cambios en los requisitos o prioridades. Promueve una comunicación constante entre el equipo, lo que mejora la colaboración y la detección temprana de problemas. Al involucrar a los clientes en revisiones periódicas, se asegura que el producto se ajuste a sus necesidades reales. Además, **SCRUM** fomenta la mejora continua a través de retrospectivas, lo que ayuda a optimizar tanto el proceso como la productividad del equipo.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 ## Definición de la idea o producto a desarrollar
 El producto a desarrollar sería un software muy similar a la aplicación de **Netflix** (aplicación que se encarga de transmitir contenido como películas o series).  
 Este producto consta de varios microservicios para la gestión y control de la aplicación.  
 Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, el control de película y el control de contenidos, aunque podrá ir aumentando o disminuyendo según las necesidades de la aplicación.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 ## Definición de los requisitos
 
@@ -40,7 +56,7 @@ Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, e
 
 - **Protección de Datos:** Aquellos datos sensibles correspondientes a usuarios deben de poderse acceder únicamente de manera autorizada.
 - **Acceso a rutas protegidas:** Deben de cuidarse los accesos a determinadas rutas que se deban proteger, como el panel de administrador y gestor de contenidos.
-- **Acceso autorizado a contenido:** El contenido como series o películas solamente debe reproducirse desde aquellas cuentas que contengan una subscripción que les permita hacerlo.
+- **Acceso autorizado a contenido:** El contenido como series o películas solamente debe reproducirse desde aquellas cuentas que contengan una suscripción que les permita hacerlo.
 
 **Rendimiento:**
 
@@ -59,6 +75,8 @@ Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, e
 
 - **Interfaz Intuitiva:** Diseño de una interfaz amigable, indicando los estados y el apartado en el que nos encontramos, fácil de navegar para todos los usuarios.
 - **Diseño Responsive:** Diseño web que se adapte a la mayoría de tamaños de pantalla disponibles.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 ### REQUISITOS FUNCIONALES
 
@@ -92,11 +110,12 @@ Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, e
    - **Gestión de Contenidos:** Herramientas para agregar, editar y eliminar películas y series en la plataforma.
    - **Gestión de Usuarios:** Administrar cuentas de usuarios, incluyendo la capacidad de banear o inactivar cuentas según sea necesario.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Relaciones entre requisitos
 Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos épicos en historias de usuario que deberemos ir completando en cada sprint. Estas historias de usuario se deben completar en un solo sprint, sin dar nunca lugar a implementarlas en diferentes sprints.
 
-![Descripción de la imagen](https://drive.google.com/uc?export=view&id=157DGgCBtgWgRMDLX-N2yPjrFtqvfdqHS)
-
+[**Volver arriba**](#planificación-práctica-1)
 
 ## Priorización de los requisitos (Por terminar)
 - **Registro de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
@@ -116,12 +135,16 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 - **Gestión de Contenidos:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
 - **Gestión de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
 
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Estimación del proyecto
 
 - **Número de sprint:** 4
 - **Duración de los sprints:** 1 semana
 - **Requisitos por sprint:** 8
 - **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint, y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 ## Organización de los sprints
 **DISPONIBLES: 35 h semanales**
@@ -135,17 +158,23 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
    - Proceso de Pago - 2h
    - Gestión de Usuario (Admin) - 8h
 
+[**Volver arriba**](#planificación-práctica-1)
+
 - **Sprint 2:** 26 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 32 h | Centrada en Contenido
    - Catálogo de Contenido - 10h
    - Función de Búsqueda - 6h
    - Controles de Reproducción - 2h
    - Gestión de Contenidos (ADMIN) - 8h
 
+[**Volver arriba**](#planificación-práctica-1)
+
 - **Sprint 3:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Centrada en Visualizaciones
    - Calificaciones y Reseñas - 5h
    - Lista de Favoritos - 3h
    - Historial de visualización - 6h
    - Recomendaciones - 14h
+
+[**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 4:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Comprobación de requisitos no funcionales
    - Protección de Datos - 8h
@@ -157,3 +186,5 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
    - Interfaz intuitiva - 1h
    - Diseño Responsive - 1h
    - Escalabilidad - 3h
+
+[**Volver arriba**](#planificación-práctica-1)
