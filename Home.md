@@ -1,1 +1,1 @@
-Welcome to the proyecto24-gb03 wiki!
+Bienvenidos a nuestra página de la asignatura Gestión de Proyectos Software.
