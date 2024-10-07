@@ -120,7 +120,7 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 
 [**Volver arriba**](#planificación-práctica-1)
 
-## Priorización de los requisitos (Por terminar)
+## Priorización de los requisitos 
 - **Registro de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente. Además es necesario para implementar requisitos posteriores como el inicio de sesión
 - **Inicio de sesión:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente. Es un requisito necesario para implementar posteriores funcionalidades como por ejemplo las reseñas. 
 - **Creación de Perfiles:** Prioridad media, mejora la experiencia de usuarios. Es una función dentro de la aplicación que no sería estrictamente necesaria para implementar otros requisitos. 
