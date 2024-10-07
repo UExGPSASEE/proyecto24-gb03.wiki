@@ -7,9 +7,6 @@ La empresa de desarrollo está conformada por 4 estudiantes de las UEX que se de
 
 **Product Owner:**
 
-
-
-
 El encargado de gestionar las tareas pendientes del equipo de trabajo será **Alejandro Bofill**, pues se enfocará en maximizar el valor del producto y representar los intereses del cliente, priorizando las historias de usuario, siendo este el coordinador principal entre el equipo de desarrollo y las partes interesadas (stakeholders). Además, asegurará que el equipo esté trabajando correctamente en el desarrollo del trabajo.
 
 **Scrum Master:**
