@@ -121,21 +121,19 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 [**Volver arriba**](#planificación-práctica-1)
 
 ## Priorización de los requisitos (Por terminar)
-- **Registro de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
-- **Inicio de sesión:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
-- **Creación de Perfiles:** Prioridad media, mejora la experiencia de usuarios.
-- **Personalización de Perfiles:** Prioridad baja, mejora la experiencia de usuarios.
-- **Catálogo de Contenidos:** Prioridad alta, es necesario tener el catálogo de contenidos para que funcione correctamente.
-- **Función de Búsqueda:** Prioridad media, mejora la experiencia de usuarios.
-- **Streaming de Contenidos:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
-- **Controles de Reproducción:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
-- **Planes de Suscripción:** Prioridad media, no es necesario para que funcione pero es importante.
-- **Proceso de Pago:** Prioridad alta, es necesario para que los usuarios puedan obtener las diferentes suscripciones de la aplicación.
-- **Calificaciones y Reseñas:** Prioridad baja, mejora la experiencia de usuarios.
-- **Listas de Favoritos:** Prioridad baja, mejora la experiencia de usuarios.
-- **Historial de Visualización:** Prioridad baja, mejora la experiencia de usuarios.
-- **Recomendaciones Personalizadas:** Prioridad baja, mejora la experiencia de usuarios.
-- **Gestión de Contenidos:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
+- **Registro de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente. Además es necesario para implementar requisitos posteriores como el inicio de sesión
+- **Inicio de sesión:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente. Es un requisito necesario para implementar posteriores funcionalidades como por ejemplo las reseñas. 
+- **Creación de Perfiles:** Prioridad media, mejora la experiencia de usuarios. Es una función dentro de la aplicación que no sería estrictamente necesaria para implementar otros requisitos. 
+- **Personalización de Perfiles:** Prioridad baja, mejora la experiencia de usuarios. No es una tarea necesaria y consideramos que sería menos prioritario que otros requisitos que si son necesarios para desarrollos posteriores. 
+- **Catálogo de Contenidos:** Prioridad alta, es necesario tener el catálogo de contenidos para que funcione correctamente. Además es un requisito necesario como por ejemplo la búsqueda. 
+- **Función de Búsqueda:** Prioridad media, mejora la experiencia de usuarios. No es una función de la que dependan otras por lo que tendría menos prioridad que las que si las tienen. 
+- **Planes de Suscripción:** Prioridad media, no es necesario para que funcione pero es importante. Es una funcionalidad importante para la aplicacion pero existen requisitos mas necesarios que la implementación que los planes de suscripción. 
+- **Proceso de Pago:** Prioridad media, es necesario para que los usuarios puedan obtener las diferentes suscripciones de la aplicación. No es una funcionalidad estrictamente necesaria para que funcione y de la que dependan los otros requisitos pero igualmente es importante que exista un proceso de pago dentro de nuestra aplicación. 
+- **Calificaciones y Reseñas:** Prioridad baja, mejora la experiencia de usuarios. No es una funcionalidad de la que dependan otras, es una funcionalidad que proporciona calidad a la aplicación. 
+- **Listas de Favoritos:** Prioridad baja, mejora la experiencia de usuarios. No es una funcionalidad de la que dependan otras, es una funcionalidad que proporciona calidad a la aplicación. 
+- **Historial de Visualización:** Prioridad baja, mejora la experiencia de usuarios. No dependen otras funcionalidades de ella y es un requisito que aporta calidad a la aplicación por lo que no es estrictamente necesario para que la aplicación funcione. 
+- **Recomendaciones Personalizadas:** Prioridad baja, mejora la experiencia de usuarios. No dependen otras funcionalidades de ella y es un requisito que aporta calidad a la aplicación por lo que no es estrictamente necesario para que la aplicación funcione
+- **Gestión de Contenidos:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente. Es un requisito muy importante para la aplicacion ya que un administrador debe poder administrar tanto los contenidos como los usuarios. 
 - **Gestión de Usuarios:** Prioridad alta, es un requisito necesario para que la aplicación funcione correctamente.
 
 [**Volver arriba**](#planificación-práctica-1)
