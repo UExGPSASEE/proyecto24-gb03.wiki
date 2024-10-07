@@ -147,6 +147,8 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 - **Requisitos por sprint:** 8
 - **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint, y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
 
+Hemos decidido organizar 1 sprint por semana y cada sprint dedicarle a los 3 componentes que va a tener nuestra aplicacion. Cada sprint está orientado a un componente. Disponemos de 35 horas semanales y hemos distribuido las historias de usuario de manera que sea viable realizar cada sprint de manera correcta sin sobrepasar las horas estimadas
+
 [**Volver arriba**](#planificación-práctica-1)
 
 ## Organización de los sprints
@@ -157,17 +159,21 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
    - Inicio de Sesión - 4h
    - Creación de Perfiles - 4h
    - Personalización de Perfiles - 2h
-   - Planes de Suscripción - 4h
-   - Proceso de Pago - 2h
+
    - Gestión de Usuario (Admin) - 8h
+
+En este primer sptrint hemos comenzado por los requisitos de Gestión de Usuarios, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
 
 [**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 2:** 26 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 32 h | Centrada en Contenido
    - Catálogo de Contenido - 10h
+   - Gestión de Contenidos (ADMIN) - 8h
    - Función de Búsqueda - 6h
    - Controles de Reproducción - 2h
-   - Gestión de Contenidos (ADMIN) - 8h
+
+
+Este sprint está orientado a la gestión de contenidos ya que es un componente clave para desarrollar posteriormente las calificaciones, reseñas, lista de favoritos, historial de visualización y recomendaciones. Hemos organizado las tareas en función de su prioridad dentro del proyecto.
 
 [**Volver arriba**](#planificación-práctica-1)
 
