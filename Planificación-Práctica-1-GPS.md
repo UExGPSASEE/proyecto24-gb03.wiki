@@ -156,13 +156,14 @@ Hemos decidido organizar 1 sprint por semana y cada sprint dedicarle a los 3 com
 
 - **Sprint 1:** 27 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 33 h | Centrada en Usuario
    - Registro de Usuario - 3h
+   - Planes de Suscripción - 4h
+   - Proceso de Pago - 2h
    - Inicio de Sesión - 4h
    - Creación de Perfiles - 4h
    - Personalización de Perfiles - 2h
-
    - Gestión de Usuario (Admin) - 8h
 
-En este primer sptrint hemos comenzado por los requisitos de Gestión de Usuarios, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
+En este primer sprint hemos comenzado por los requisitos de Gestión de Usuarios, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
 
 [**Volver arriba**](#planificación-práctica-1)
 
@@ -183,6 +184,8 @@ Este sprint está orientado a la gestión de contenidos ya que es un componente 
    - Historial de visualización - 6h
    - Recomendaciones - 14h
 
+En este sprint hemos decidido desarrollar los requisitos que no son esenciales pero son necesarios ya que no se necesitan implementar estas funcionalidades para implementar requisitos posteriores. 
+
 [**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 4:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Comprobación de requisitos no funcionales
@@ -195,5 +198,7 @@ Este sprint está orientado a la gestión de contenidos ya que es un componente 
    - Interfaz intuitiva - 1h
    - Diseño Responsive - 1h
    - Escalabilidad - 3h
+
+Estos requisitos no funcionales se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras en el inicio de sesión.
 
 [**Volver arriba**](#planificación-práctica-1)
