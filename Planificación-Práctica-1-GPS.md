@@ -113,6 +113,9 @@ Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, e
 [**Volver arriba**](#planificación-práctica-1)
 
 ## Relaciones entre requisitos
+
+![Descripción de la imagen](https://drive.google.com/uc?export=view&id=157DGgCBtgWgRMDLX-N2yPjrFtqvfdqHS)
+
 Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos épicos en historias de usuario que deberemos ir completando en cada sprint. Estas historias de usuario se deben completar en un solo sprint, sin dar nunca lugar a implementarlas en diferentes sprints.
 
 [**Volver arriba**](#planificación-práctica-1)
