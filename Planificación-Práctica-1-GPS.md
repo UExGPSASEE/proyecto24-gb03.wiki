@@ -154,7 +154,7 @@ A continuación se detalla una tabla con las horas disponibles de los recursos:
 
 [**Volver arriba**](#planificación-práctica-1)
 
-##Definición de la planificación, adaptada al proceso de desarrollo a seguir
+## Definición de la planificación, adaptada al proceso de desarrollo a seguir
 Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es **Scrum**, para ello dividiremos los sprints en 4, donde cada uno de estos durará 5 días, ya que las semanas disponibles para el desarrollo de la aplicación son 4.
 
 ### Organización:
