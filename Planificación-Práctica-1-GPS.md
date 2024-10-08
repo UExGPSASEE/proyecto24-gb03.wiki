@@ -40,6 +40,13 @@ De esta tarea se encargará **Álvaro Hidalgo**, pues implementará las caracter
 
 [**Volver arriba**](#planificación-práctica-1)
 
+## Definición de la idea o producto a desarrollar
+El producto a desarrollar sería un software muy similar a la aplicación de **Netflix** (aplicación que se encarga de transmitir contenido como películas o series).  
+Este producto consta de varios microservicios para la gestión y control de la aplicación.  
+Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, el control de película y el control de contenidos, aunque podrá ir aumentando o disminuyendo según las necesidades de la aplicación.
+
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Identificación del proceso de desarrollo a seguir
 En nuestro caso, hemos escogido **SCRUM** como proceso de desarrollo a seguir. Hemos escogido esta metodología ya que es una de las más utilizadas a día de hoy por los equipos de desarrollo empresariales. Consideramos que acostumbrarnos a trabajar utilizando esta metodología nos puede venir bien para nuestra vida laboral, ya que al ser de las más utilizadas es probable que debamos llevarla a cabo algún día. Por otra parte, creemos también que nos puede beneficiar a la hora de realizar el desarrollo, permitiéndonos realizarlo en base a pequeños objetivos cada semana, y no en base a una gran planificación previa, la cual puede conllevar gran cantidad de esfuerzo y además sufrir cambios durante la implementación debido a imprevistos.
 
@@ -48,12 +55,6 @@ En nuestro caso, hemos escogido **SCRUM** como proceso de desarrollo a seguir. H
 ## Definición del proceso de desarrollo
 **SCRUM** es una metodología ágil que ofrece varias ventajas clave en el desarrollo de software. Su enfoque en ciclos cortos (sprints) permite una entrega rápida y continua de valor, lo que facilita la adaptación a cambios en los requisitos o prioridades. Promueve una comunicación constante entre el equipo, lo que mejora la colaboración y la detección temprana de problemas. Al involucrar a los clientes en revisiones periódicas, se asegura que el producto se ajuste a sus necesidades reales. Además, **SCRUM** fomenta la mejora continua a través de retrospectivas, lo que ayuda a optimizar tanto el proceso como la productividad del equipo.
 
-[**Volver arriba**](#planificación-práctica-1)
-
-## Definición de la idea o producto a desarrollar
-El producto a desarrollar sería un software muy similar a la aplicación de **Netflix** (aplicación que se encarga de transmitir contenido como películas o series).  
-Este producto consta de varios microservicios para la gestión y control de la aplicación.  
-Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, el control de película y el control de contenidos, aunque podrá ir aumentando o disminuyendo según las necesidades de la aplicación.
 
 [**Volver arriba**](#planificación-práctica-1)
 
@@ -163,36 +164,29 @@ A continuación se detalla una tabla con las horas disponibles de los recursos:
 
 
 ## Definición de la planificación, adaptada al proceso de desarrollo a seguir
-Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es **Scrum**, para ello dividiremos los sprints en 4, donde cada uno de estos durará 5 días, ya que las semanas disponibles para el desarrollo de la aplicación son 4.
 
-### Organización:
+Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es **Scrum**. Para ello, dividiremos los sprints en 4, donde cada uno de estos durará 5 días, ya que las semanas que tengamos disponibles para el desarrollo de la aplicación son de 4.
 
-- **Sprint 1** → Control de Usuarios.  
-  _Duración: 07/10/2024 - 11/10/2024_
+### Organización de los sprints
 
-- **Sprint 2** → Control de contenido.  
-  _Duración: 14/10/2024 - 18/10/2024_
+A continuación, se detalla la organización de los sprints:
 
-- **Sprint 3** → Control de interacción y personalización.  
-  _Duración: 21/10/2024 - 25/10/2024_
+| **Sprint** | **Objetivo**                       | **Duración**              |
+|------------|------------------------------------|---------------------------|
+| Sprint 1º  | Control de Usuarios                | 07/10/2024 - 11/10/2024   |
+| Sprint 2º  | Control de contenido               | 14/10/2024 - 18/10/2024   |
+| Sprint 3º  | Control de recomendaciones         | 21/10/2024 - 25/10/2024   |
+| Sprint 4º  | Control de requisitos no funcionales | 28/10/2024 - 01/11/2024 |
 
-- **Sprint 4** → Control de requisitos no funcionales.  
-  _Duración: 28/10/2024 - 01/11/2024_
+En cada sprint, además, debemos contar con todas las reuniones que se producen dentro de ellas. En nuestro caso, se llegarán a tener por cada sprint **4 reuniones** con una duración de **1 hora** cada una, con el propósito de poder seguir la metodología de una manera correcta y rápida.
 
-En cada sprint, además, debemos contar todas las reuniones que se producen dentro de ellas. En nuestro caso, se tendrán por cada sprint 4 reuniones con una duración de 1 hora, con el propósito de seguir la metodología de una manera correcta y rápida. Dos de ellas al principio para planear la ejecución del sprint, las otras dos al final para evaluar y realizar una retrospección del sprint de dicha semana.
+Por último, cada sprint está conformada por distintos **recursos épicos** que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
 
-Por último, cada sprint está conformado por distintos **recursos épicos**, que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
-[**Volver arriba**](#planificación-práctica-1)
-
-
-## Estimación del proyecto
+## Estimación del proyecto y requisitos
 
 - **Número de sprint:** 4
 - **Duración de los sprints:** 1 semana
-- **Requisitos por sprint:** 8
-- **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint, y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
-
-Hemos decidido organizar 1 sprint por semana y dedicar cada sprint a uno de los 3 componentes que va a tener nuestra aplicación, junto con otro sprint final enfocado al control y cumplimiento de los requisitos no funcionales. Disponemos de 35 horas semanales y hemos distribuido las historias de usuario de manera que sea viable realizar cada sprint de manera correcta sin sobrepasar las horas estimadas. Esta organización se debe a que los tiempos de cada requisito cuadraban perfectamente en cada semana, permitiéndonos enfocar nuestros esfuerzos de cada sprint en cada uno de los componentes.
+- **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los requisitos establecidos en cada sprint.
 
 [**Volver arriba**](#planificación-práctica-1)
 
@@ -201,6 +195,8 @@ Hemos decidido organizar 1 sprint por semana y dedicar cada sprint a uno de los 
 - **Número de sprint:** 4
 - **Duración de los sprints:** 1 semana
 - **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
+
+[**Volver arriba**](#planificación-práctica-1)
 
 ### Organización de los sprints
 
