@@ -284,6 +284,25 @@ Y si queremos controlar los precios del proyecto según los sprints producidos, 
 
 [**Volver arriba**](#planificación-práctica-1)
 
+# Viabilidad
+
+## Viabilidad por roles
+
+## Viabilidad del Scrum Master
+
+| **Día**      | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|--------------|--------------|--------------|--------------|--------------|
+| **Lunes**    | 2            | 2            | 2            | 2            |
+| **Martes**   | 1            | 2            | 1            | 1            |
+| **Miércoles**| 1,5          | 0            | 2            | 1,8          |
+| **Jueves**   | 1,67         | 1            | 1            | 1,33         |
+| **Viernes**  | 2            | 2            | 2            | 2            |
+| **Total -->**| **8,17**     | **7**        | **8**        | **8,13**     |
+
+![Gráfica del Scrum Master](https://github.com/tu_usuario/tu_repositorio/blob/main/ruta/a/la/imagen.png?raw=true)
+
+
+
 
 
 ## Conclusiones
