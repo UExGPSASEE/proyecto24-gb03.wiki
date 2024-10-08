@@ -196,52 +196,65 @@ Hemos decidido organizar 1 sprint por semana y dedicar cada sprint a uno de los 
 
 [**Volver arriba**](#planificación-práctica-1)
 
-## Organización de los sprints
-**DISPONIBLES: 35 h semanales**
+## Estimación del proyecto y requisitos
 
-- **Sprint 1:** 27 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 33 h | Centrada en Usuario
-   - Registro de Usuario - 3h 
-   - Inicio de Sesión - 4h 
-   - Planes de Suscripción - 4h
-   - Proceso de Pago - 2h
-   - Creación de Perfiles - 4h
-   - Personalización de Perfiles - 2h
-   - Gestión de Usuario (Admin) - 8h
+- **Número de sprint:** 4
+- **Duración de los sprints:** 1 semana
+- **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
 
-En este primer sprint hemos comenzado por los requisitos de Gestión de Usuarios, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
+### Organización de los sprints
 
+**DISPONIBLES: 60 h semanales**
 
-- **Sprint 2:** 26 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 32 h | Centrada en Contenido
-   - Catálogo de Contenido - 10h
-   - Gestión de Contenidos (ADMIN) - 8h
-   - Función de Búsqueda - 6h
+#### Sprint 1º: 43h Centrada en Usuario (16h de reuniones semanales, 4h por miembro)
 
-Este sprint está orientado a la gestión de contenidos ya que es un componente clave para desarrollar posteriormente las calificaciones, reseñas, lista de favoritos, historial de visualización y recomendaciones. Hemos organizado las tareas en función de su prioridad dentro del proyecto.
+- **Registro de Usuario:** 2h + 1 hora de seguridad
+- **Inicio de Sesión:** 3h + 1 hora de seguridad
+- **Creación de Perfiles:** 4h
+- **Personalización de Perfiles:** 2h
+- **Planes de Suscripción:** 4h
+- **Proceso de Pago:** 2h
+- **Gestión de Usuario (Admin):** 8h
 
+**Descripción:**
+En este primer sprint hemos comenzado por los requisitos de **Gestión de Usuarios**, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
 
-- **Sprint 3:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Centrada en Visualizaciones
-   - Calificaciones y Reseñas - 5h
-   - Lista de Favoritos - 3h
-   - Historial de visualización - 6h
-   - Recomendaciones - 14h
+#### Sprint 2º: 40h Centrada en Contenido (16h de reuniones semanales, 4h por miembro)
 
-En este sprint hemos decidido desarrollar los requisitos que no son esenciales pero son necesarios ya que no se necesitan implementar estas funcionalidades para implementar requisitos posteriores. 
+- **Catálogo de Contenido:** 10h
+- **Función de Búsqueda:** 6h
+- **Gestión de Contenidos (ADMIN):** 8h
 
+**Descripción:**
+Este sprint está orientado a la **gestión de contenidos** ya que es un componente clave para desarrollar posteriormente las calificaciones, reseñas, lista de favoritos, historial de visualización y recomendaciones. Hemos organizado las tareas en función de su prioridad dentro del proyecto.
 
-- **Sprint 4:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Comprobación de requisitos no funcionales
-   - Protección de Datos - 8h
-   - Control de Acceso a rutas protegidas - 4h
-   - Control de Acceso autorizado a contenido - 4h
-   - Tiempo de carga - 2h
-   - Código limpio y Documentado - 2h
-   - Modularidad - 3h
-   - Interfaz intuitiva - 1h
-   - Diseño Responsive - 1h
-   - Escalabilidad - 3h
+#### Sprint 3º: 44h Centrada en Interacción y Personalización (16h de reuniones semanales, 4h por miembro)
 
-Estos requisitos no funcionales se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras o detalles a pulir en el inicio de sesión. 
+- **Calificaciones y Reseñas:** 5h
+- **Lista de Favoritos:** 3h
+- **Historial de Visualización:** 6h
+- **Recomendaciones:** 14h
+
+**Descripción:**
+En este tercer sprint hemos decidido desarrollar los requisitos centrados en **interacción y personalización** ya que no se necesitan implementar estas funcionalidades para implementar requisitos posteriores. Otra razón por la que estos requisitos son implementados en este tercer sprint es porque es necesario tener implementados los requisitos épicos de gestión de usuarios y gestión de contenido para poder desarrollar estas historias de usuario dependientes.
+
+#### Sprint 4º: 44h Comprobación de requisitos no funcionales (16h de reuniones semanales, 4h por miembro)
+
+- **Protección de Datos:** 8h
+- **Acceso a rutas protegidas:** 4h
+- **Acceso autorizado a contenido:** 4h
+- **Tiempo de carga:** 2h
+- **Código limpio y Documentado:** 2h
+- **Modularidad:** 3h
+- **Interfaz Intuitiva:** 1h
+- **Diseño Responsive:** 1h
+- **Escalabilidad:** 3h
+
+**Descripción:**
+Estos **requisitos no funcionales** se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras o detalles a pulir en el inicio de sesión.
 
 [**Volver arriba**](#planificación-práctica-1)
+
 
 ## Costes del proyecto
 
