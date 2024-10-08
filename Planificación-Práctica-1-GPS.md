@@ -176,6 +176,7 @@ En cada sprint, además, debemos contar todas las reuniones que se producen dent
 Por último, cada sprint está conformado por distintos **recursos épicos**, que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
 [**Volver arriba**](#planificación-práctica-1)
 
+
 ## Estimación del proyecto
 
 - **Número de sprint:** 4
@@ -238,3 +239,7 @@ En este sprint hemos decidido desarrollar los requisitos que no son esenciales p
 Estos requisitos no funcionales se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras en el inicio de sesión.
 
 [**Volver arriba**](#planificación-práctica-1)
+
+
+
+
