@@ -140,15 +140,18 @@ Todos los requisitos que se han ido reuniendo para la implementación del proyec
 
 A continuación se detalla una tabla con las horas disponibles de los recursos:
 
-| **Nombre**   | **Horas por días** | **Otros proyectos** | **Tiempo personal** | **Actividades Scrum** | **Horas/Esfuerzo disponible** | **Horas semanales (5 días)** | **Horas en grupo** |
-|--------------|--------------------|---------------------|---------------------|-----------------------|-------------------------------|-----------------------------|--------------------|
-| **Antonio**  | 2                  | 0,5                 | 1,5                 | 0,5                   | 1                             | 10                          | 2,5                |
-| **Alejandro**| 1,5                | 1                   | 1                   | 1                     | 1                             | 7,5                         | 2,5                |
-| **Álvaro**   | 1,5                | 2                   | 2                   | 1                     | 0,5                           | 5                           | 2,5                |
-| **Francisco**| 1,5                | 1,5                 | 1,5                 | 0,5                   | 0,5                           | 5                           | 2,5                |
-| **Total**    | **7**              | **5**               | **6**               | **3**                 | **3**                         | **27,5**                    | **2,5**            |
+## Disponibilidad de los recursos
+
+| **Nombre** | **Rol**                | **Horas por días** | **Otros proyectos** | **Tiempo personal** | **Actividades Scrum a la semana** | **Horas/Esfuerzo disponible al día** | **Horas/Esfuerzo a la semana** |
+|------------|------------------------|--------------------|---------------------|---------------------|------------------------------------|--------------------------------------|-------------------------------|
+| **Alejandro** | Product Owner         | 8                  | 4                   | 2                   | 4                                  | 2                                    | 10                            |
+| **Francisco** | Scrum Master          | 8                  | 5                   | 1                   | 4                                  | 2                                    | 10                            |
+| **Antonio**   | Desarrollador Senior  | 8                  | 2                   | 2                   | 4                                  | 4                                    | 20                            |
+| **Álvaro**    | Desarrollador Junior  | 8                  | 1                   | 3                   | 4                                  | 4                                    | 20                            |
+| **Total**     |                        | **32**             | **12**              | **8**               | **16**                             | **12**                               | **60**                        |
 
 [**Volver arriba**](#planificación-práctica-1)
+
 
 ## Definición de la planificación, adaptada al proceso de desarrollo a seguir
 Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es **Scrum**, para ello dividiremos los sprints en 4, donde cada uno de estos durará 5 días, ya que las semanas disponibles para el desarrollo de la aplicación son 4.
@@ -237,10 +240,10 @@ Para la gestión y realización del proyecto se consta de varios recursos humano
 
 | **Rol**               | **Nombre**             | **Presupuesto por hora (€)** |
 |-----------------------|------------------------|------------------------------|
-| Scrum Master          | Francisco Moreno       | 24.00€                        |
-| Product Owner         | Alejandro Bofil        | 28.00€                        |
-| Desarrollador Senior  | Antonio Jesús Sánchez  | 45.00€                        |
-| Desarrollador Junior  | Álvaro Hidalgo         | 20.00€                        |
+| Scrum Master          | Francisco Moreno       | 24,00€                        |
+| Product Owner         | Alejandro Bofill       | 28,00€                        |
+| Desarrollador Senior  | Antonio Jesús Sánchez  | 45,00€                        |
+| Desarrollador Junior  | Álvaro Hidalgo         | 20,00€                        |
 
 Una vez asociado el presupuesto por hora del personal, se realizará una estimación de lo que se llegará a costear el proyecto en recursos humanos.
 
@@ -248,21 +251,21 @@ Considerando que la duración del proyecto son 4 semanas y que el trabajo asocia
 
 | **Rol**               | **Coste (€)**  |
 |-----------------------|----------------|
-| Scrum Master          | 836.73€        |
-| Product Owner         | 750.00€        |
-| Desarrollador Senior  | 2,472.00€      |
-| Desarrollador Junior  | 1,098.67€      |
-| **Total**             | **5,157.40€**  |
+| Scrum Master          | 836,73€        |
+| Product Owner         | 750,00€        |
+| Desarrollador Senior  | 2,472,00€      |
+| Desarrollador Junior  | 1,098,67€      |
+| **Total**             | **5.157,40€**  |
 
 
 Y si queremos controlar los precios del proyecto según los sprints producidos, quedará la cosa tal que así:
 
 | **Sprint**  | **Coste (€)**  |
 |-------------|----------------|
-| 1º Sprint   | 1,291.48€      |
-| 2º Sprint   | 1,213.50€      |
-| 3º Sprint   | 1,326.00€      |
-| 4º Sprint   | 1,326.42€      |
+| 1º Sprint   | 1.291,48€      |
+| 2º Sprint   | 1.213,50€      |
+| 3º Sprint   | 1.326,00€      |
+| 4º Sprint   | 1.326,42€      |
 
 [**Volver arriba**](#planificación-práctica-1)
 
