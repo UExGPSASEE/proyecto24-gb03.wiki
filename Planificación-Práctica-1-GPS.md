@@ -9,13 +9,13 @@ La empresa de desarrollo está conformada por 4 estudiantes de las UEX que se de
 
 **Product Owner:**
 
-El encargado de gestionar las tareas pendientes del equipo de trabajo será **Alejandro Bofill**, pues se enfocará en maximizar el valor del producto y representar los intereses del cliente, priorizando las historias de usuario, siendo este el coordinador principal entre el equipo de desarrollo y las partes interesadas (stakeholders). Además, asegurará que el equipo esté trabajando correctamente en el desarrollo del trabajo.
+El encargado de gestionar las tareas pendientes del equipo de trabajo será **Alejandro Bofill**, será este el coordinador principal entre el equipo de desarrollo y las partes interesadas (stakeholders). Asegurará que el equipo esté trabajando correctamente en el desarrollo del trabajo. Aparte de dirigir el equipo también trabajará en el desarrollo de determinados requisitos.
 
 [**Volver arriba**](#planificación-práctica-1)
 
 **Scrum Master:**
 
-Esta tarea la realizará **Francisco Moreno**, pues se encargará de garantizar que se implemente correctamente el modelo de trabajo elegido, que en este caso es **SCRUM**. Por lo que ayudará al equipo a eliminar obstáculos y mejorar en cada Sprint. También actúa como coordinador entre el Product Owner y los desarrolladores tanto senior como junior.
+Esta tarea la realizará **Francisco Moreno**, pues se encargará de garantizar que se implemente correctamente el modelo de trabajo elegido, que en este caso es **SCRUM**. Por lo que ayudará al equipo a eliminar obstáculos y mejorar en cada Sprint. Actuará como coordinador entre el Product Owner y los desarrolladores tanto senior como junior. Además participará en el desarrollo e implementación de algunos requisitos.
 
 [**Volver arriba**](#planificación-práctica-1)
 
