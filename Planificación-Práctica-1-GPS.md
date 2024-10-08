@@ -138,6 +138,22 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 
 [**Volver arriba**](#planificación-práctica-1)
 
+## Disponibilidad de los recursos
+
+Todos los requisitos que se han ido reuniendo para la implementación del proyecto han de ser completados por los distintos recursos que componen el equipo como se ha mencionado anteriormente en la planificación, por ello se ha de organizar las horas disponibles que tengan dicho componente con los requisitos que hay que cumplir.
+
+A continuación se detalla una tabla con las horas disponibles de los recursos:
+
+| **Nombre**   | **Horas por días** | **Otros proyectos** | **Tiempo personal** | **Actividades Scrum** | **Horas/Esfuerzo disponible** | **Horas semanales (5 días)** | **Horas en grupo** |
+|--------------|--------------------|---------------------|---------------------|-----------------------|-------------------------------|-----------------------------|--------------------|
+| **Antonio**  | 2                  | 0,5                 | 1,5                 | 0,5                   | 1                             | 10                          | 2,5                |
+| **Alejandro**| 1,5                | 1                   | 1                   | 1                     | 1                             | 7,5                         | 2,5                |
+| **Álvaro**   | 1,5                | 2                   | 2                   | 1                     | 0,5                           | 5                           | 2,5                |
+| **Francisco**| 1,5                | 1,5                 | 1,5                 | 0,5                   | 0,5                           | 5                           | 2,5                |
+| **Total**    | **7**              | **5**               | **6**               | **3**                 | **3**                         | **27,5**                    | **2,5**            |
+
+[**Volver arriba**](#planificación-práctica-1)
+
 ## Estimación del proyecto
 
 - **Número de sprint:** 4
