@@ -120,7 +120,7 @@ En nuestro caso, hemos escogido **SCRUM** como proceso de desarrollo a seguir. H
 
 ## Relaciones entre requisitos
 
-![Descripción de la imagen](https://drive.google.com/uc?export=view&id=157DGgCBtgWgRMDLX-N2yPjrFtqvfdqHS)
+![Descripción de la imagen](https://drive.google.com/uc?export=view&id=14UPeT7k9KXW_uQZt7iEfZf8oa20nFSrr)
 
 Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos épicos en historias de usuario que deberemos ir completando en cada sprint. Estas historias de usuario se deben completar en un solo sprint, sin dar nunca lugar a implementarlas en diferentes sprints.
 
