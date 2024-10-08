@@ -198,7 +198,6 @@ Hemos decidido organizar 1 sprint por semana y dedicar cada sprint a uno de los 
 
 En este primer sprint hemos comenzado por los requisitos de Gestión de Usuarios, ya que es una pieza clave de la que parten otros requisitos como las suscripciones, la gestión de perfiles o la interacción y personalización de contenidos.
 
-[**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 2:** 26 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 32 h | Centrada en Contenido
    - Catálogo de Contenido - 10h
@@ -207,7 +206,6 @@ En este primer sprint hemos comenzado por los requisitos de Gestión de Usuarios
 
 Este sprint está orientado a la gestión de contenidos ya que es un componente clave para desarrollar posteriormente las calificaciones, reseñas, lista de favoritos, historial de visualización y recomendaciones. Hemos organizado las tareas en función de su prioridad dentro del proyecto.
 
-[**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 3:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Centrada en Visualizaciones
    - Calificaciones y Reseñas - 5h
@@ -217,7 +215,6 @@ Este sprint está orientado a la gestión de contenidos ya que es un componente 
 
 En este sprint hemos decidido desarrollar los requisitos que no son esenciales pero son necesarios ya que no se necesitan implementar estas funcionalidades para implementar requisitos posteriores. 
 
-[**Volver arriba**](#planificación-práctica-1)
 
 - **Sprint 4:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Comprobación de requisitos no funcionales
    - Protección de Datos - 8h
