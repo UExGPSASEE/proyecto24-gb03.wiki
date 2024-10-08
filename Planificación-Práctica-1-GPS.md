@@ -92,21 +92,17 @@ Estos irán dirigidos principalmente a 3 partes, las cuales son: los clientes, e
    - **Catálogo de Contenidos:** Presentar una lista de películas y series organizadas por géneros.
    - **Función de Búsqueda:** Permitir a los usuarios buscar contenido específico por título, género o palabra clave.
 
-4. **Reproducción de Videos**
-   - **Streaming de Contenidos:** Reproducir películas y episodios de series.
-   - **Controles de Reproducción:** Ofrecer opciones básicas como reproducir, pausar, adelantar y retroceder.
-
-5. **Suscripciones y Gestión de Planes**
+4. **Suscripciones y Gestión de Planes**
    - **Planes de Suscripción:** Ofrecer diferentes niveles de suscripción (por ejemplo, Básico, Estándar, Premium) con beneficios específicos.
    - **Proceso de Pago:** Integrar un sistema para gestionar pagos y renovaciones automáticas.
 
-6. **Interacción y Personalización**
+5. **Interacción y Personalización**
    - **Calificaciones y Reseñas:** Permitir a los usuarios calificar sobre los contenidos vistos.
    - **Listas de Favoritos:** Posibilidad de marcar contenidos como favoritos para acceder fácilmente en el futuro.
    - **Historial de Visualización:** Registrar y mostrar el historial de contenidos vistos por cada perfil.
    - **Recomendaciones Personalizadas:** Sugerir contenidos basados en las preferencias y el comportamiento de visualización del usuario.
 
-7. **Administración del Sistema (Dirigido al administrador)**
+6. **Administración del Sistema (Dirigido al administrador)**
    - **Gestión de Contenidos:** Herramientas para agregar, editar y eliminar películas y series en la plataforma.
    - **Gestión de Usuarios:** Administrar cuentas de usuarios, incluyendo la capacidad de banear o inactivar cuentas según sea necesario.
 
@@ -165,13 +161,13 @@ Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es
 - **Sprint 2** → Control de contenido.  
   _Duración: 14/10/2024 - 18/10/2024_
 
-- **Sprint 3** → Control de recomendaciones.  
+- **Sprint 3** → Control de interacción y personalización.  
   _Duración: 21/10/2024 - 25/10/2024_
 
 - **Sprint 4** → Control de requisitos no funcionales.  
   _Duración: 28/10/2024 - 01/11/2024_
 
-En cada sprint, además, debemos contar todas las reuniones que se producen dentro de ellas. En nuestro caso, se tendrán por cada sprint 4 reuniones con una duración de 1 hora, con el propósito de seguir la metodología de una manera correcta y rápida.
+En cada sprint, además, debemos contar todas las reuniones que se producen dentro de ellas. En nuestro caso, se tendrán por cada sprint 4 reuniones con una duración de 1 hora, con el propósito de seguir la metodología de una manera correcta y rápida. Dos de ellas al principio para planear la ejecución del sprint, las otras dos al final para evaluar y realizar una retrospección del sprint de dicha semana.
 
 Por último, cada sprint está conformado por distintos **recursos épicos**, que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
 [**Volver arriba**](#planificación-práctica-1)
@@ -184,7 +180,7 @@ Por último, cada sprint está conformado por distintos **recursos épicos**, qu
 - **Requisitos por sprint:** 8
 - **Viabilidad inicial:** El proyecto será viable si se consigue desarrollar los 8 requisitos por sprint, y habría que obviar dos de los requisitos o dejarlos para más adelante para que sea viable.
 
-Hemos decidido organizar 1 sprint por semana y cada sprint dedicarle a los 3 componentes que va a tener nuestra aplicacion. Cada sprint está orientado a un componente. Disponemos de 35 horas semanales y hemos distribuido las historias de usuario de manera que sea viable realizar cada sprint de manera correcta sin sobrepasar las horas estimadas
+Hemos decidido organizar 1 sprint por semana y dedicar cada sprint a uno de los 3 componentes que va a tener nuestra aplicación, junto con otro sprint final enfocado al control y cumplimiento de los requisitos no funcionales. Disponemos de 35 horas semanales y hemos distribuido las historias de usuario de manera que sea viable realizar cada sprint de manera correcta sin sobrepasar las horas estimadas. Esta organización se debe a que los tiempos de cada requisito cuadraban perfectamente en cada semana, permitiéndonos enfocar nuestros esfuerzos de cada sprint en cada uno de los componentes.
 
 [**Volver arriba**](#planificación-práctica-1)
 
@@ -192,10 +188,10 @@ Hemos decidido organizar 1 sprint por semana y cada sprint dedicarle a los 3 com
 **DISPONIBLES: 35 h semanales**
 
 - **Sprint 1:** 27 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 33 h | Centrada en Usuario
-   - Registro de Usuario - 3h
+   - Registro de Usuario - 3h 
+   - Inicio de Sesión - 4h 
    - Planes de Suscripción - 4h
    - Proceso de Pago - 2h
-   - Inicio de Sesión - 4h
    - Creación de Perfiles - 4h
    - Personalización de Perfiles - 2h
    - Gestión de Usuario (Admin) - 8h
@@ -208,8 +204,6 @@ En este primer sprint hemos comenzado por los requisitos de Gestión de Usuarios
    - Catálogo de Contenido - 10h
    - Gestión de Contenidos (ADMIN) - 8h
    - Función de Búsqueda - 6h
-   - Controles de Reproducción - 2h
-
 
 Este sprint está orientado a la gestión de contenidos ya que es un componente clave para desarrollar posteriormente las calificaciones, reseñas, lista de favoritos, historial de visualización y recomendaciones. Hemos organizado las tareas en función de su prioridad dentro del proyecto.
 
@@ -227,8 +221,8 @@ En este sprint hemos decidido desarrollar los requisitos que no son esenciales p
 
 - **Sprint 4:** 28 + 4 (Organización de Sprint) + 2 (Gestión de proyecto) = 34 h | Comprobación de requisitos no funcionales
    - Protección de Datos - 8h
-   - Acceso a rutas protegidas - 4h
-   - Acceso autorizado a contenido - 4h
+   - Control de Acceso a rutas protegidas - 4h
+   - Control de Acceso autorizado a contenido - 4h
    - Tiempo de carga - 2h
    - Código limpio y Documentado - 2h
    - Modularidad - 3h
@@ -236,7 +230,7 @@ En este sprint hemos decidido desarrollar los requisitos que no son esenciales p
    - Diseño Responsive - 1h
    - Escalabilidad - 3h
 
-Estos requisitos no funcionales se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras en el inicio de sesión.
+Estos requisitos no funcionales se habrán ido implementando junto con el requisito funcional que lo requiera. Por ejemplo, para la seguridad de inicio de sesión durante su implementación y durante este sprint se comprobarán las posibles fisuras o detalles a pulir en el inicio de sesión. 
 
 [**Volver arriba**](#planificación-práctica-1)
 
