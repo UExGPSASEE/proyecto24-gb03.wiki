@@ -4,7 +4,7 @@
 La empresa de desarrollo está conformada por 4 estudiantes de las UEX matriculados en el grado de informática de software que se dedicaran en dicho proyecto a hacer la planificación y desarrollo de una aplicación que sigue los pasos de desarrollo de la famosa aplicación “Netflix”. Esta planificación se desarrolla en la asignatura de GPS durante todo el curso dividendo los tiempo de creación en distintos sprint que serán nombrados posteriormente y la implementación de este se desarrolla en la asignatura de ASEE de la misma forma que la anterior.  Dicha empresa está bajo acuerdo de un contrato donde se especifica el tiempo que se dedicará al proyecto o las medidas que se se tomarán en caso de que no se cumpla.
 
 El equipo está compuesto por:
-- Alejandro Bofil
+- Alejandro Bofill
 - Alvaro Hidalgo
 - Francisco Moreno 
 - Antonio Jesús Sánchez 
