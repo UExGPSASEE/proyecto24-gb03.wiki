@@ -231,6 +231,40 @@ Estos requisitos no funcionales se habrán ido implementando junto con el requis
 
 [**Volver arriba**](#planificación-práctica-1)
 
+## Costes del proyecto
+
+Para la gestión y realización del proyecto se consta de varios recursos humanos los cuales serán encargados de realizar todas las tareas propuestas. Por ello, estos recursos tienen que tener un sueldo asociado a ello, el cual será el siguiente:
+
+| **Rol**               | **Nombre**             | **Presupuesto por hora (€)** |
+|-----------------------|------------------------|------------------------------|
+| Scrum Master          | Francisco Moreno       | 24.00€                        |
+| Product Owner         | Alejandro Bofil        | 28.00€                        |
+| Desarrollador Senior  | Antonio Jesús Sánchez  | 45.00€                        |
+| Desarrollador Junior  | Álvaro Hidalgo         | 20.00€                        |
+
+Una vez asociado el presupuesto por hora del personal, se realizará una estimación de lo que se llegará a costear el proyecto en recursos humanos.
+
+Considerando que la duración del proyecto son 4 semanas y que el trabajo asociado a cada rol es distinto, se realizarán las siguientes cuentas:
+
+| **Rol**               | **Coste (€)**  |
+|-----------------------|----------------|
+| Scrum Master          | 836.73€        |
+| Product Owner         | 750.00€        |
+| Desarrollador Senior  | 2,472.00€      |
+| Desarrollador Junior  | 1,098.67€      |
+| **Total**             | **5,157.40€**  |
+
+
+Y si queremos controlar los precios del proyecto según los sprints producidos, quedará la cosa tal que así:
+
+| **Sprint**  | **Coste (€)**  |
+|-------------|----------------|
+| 1º Sprint   | 1,291.48€      |
+| 2º Sprint   | 1,213.50€      |
+| 3º Sprint   | 1,326.00€      |
+| 4º Sprint   | 1,326.42€      |
+
+[**Volver arriba**](#planificación-práctica-1)
 
 
 
