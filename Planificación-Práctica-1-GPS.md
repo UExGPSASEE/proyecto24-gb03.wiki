@@ -146,7 +146,7 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 
 ## Disponibilidad de los recursos
 
-A continuación se detalla una tabla con las horas disponibles de los recursos:
+A continuación se detalla una tabla con la capacidad del equipo:
 
 
 | **Nombre** | **Rol**                | **Horas por días** | **Otros proyectos** | **Tiempo personal** | **Actividades Scrum a la semana** | **Horas/Esfuerzo disponible al día** | **Horas/Esfuerzo a la semana** |
