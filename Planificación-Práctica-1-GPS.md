@@ -286,9 +286,14 @@ Y si queremos controlar los precios del proyecto según los sprints producidos, 
 
 # Viabilidad
 
+En este apartado se analiza la viabilidad del proyecto, tanto a nivel general como por cada uno de los roles clave del equipo. Comprobamos que la carga de trabajo está correctamente distribuida y que el equipo puede cumplir con los objetivos de cada sprint de manera efectiva.
+
+El documento de donde se extraen todas las siguientes tablas se encuentra en la siguiente hoja de cálculo de Google Drive: [Hoja de Cálculo](https://docs.google.com/spreadsheets/d/1G4yZiYAE3W2TVoxeJbWb4qv8AYxUlmrN3lS_etONKw0/edit?usp=sharing).
+ 
+
 ## Viabilidad por roles
 
-En esta sección analizamos la viabilidad de cada rol dentro del equipo, evaluando si las horas asignadas a cada miembro son suficientes para cumplir con sus responsabilidades. A través de gráficos y estimaciones, aseguramos que se respeten los límites de tiempo establecidos para cada rol, garantizando así la viabilidad del proyecto y el cumplimiento de los objetivos en los plazos estipulados. Además de esto también conseguimos no "quemar" a ningún integrante del equipo, evitando que trabaje más horas de las que tiene disponibles.
+En esta sección analizamos más concretamente la viabilidad de cada rol dentro del equipo, evaluando si las horas asignadas a cada miembro son suficientes para cumplir con sus responsabilidades. A través de gráficos y estimaciones, aseguramos que se respeten los límites de tiempo establecidos para cada rol, garantizando así la viabilidad del proyecto y el cumplimiento de los objetivos en los plazos estipulados. Además de esto también conseguimos no "quemar" a ningún integrante del equipo, evitando que trabaje más horas de las que tiene disponibles.
 
 ## Viabilidad del Product Owner
 
@@ -357,7 +362,24 @@ El Desarrollador Junior tiene la capacidad de trabajar hasta 4 horas por día. A
 
 [**Volver arriba**](#planificación-práctica-1)
 
-## Viabilidad de trabajo
+## Viabilidad General
+
+La viabilidad general del proyecto es adecuada, ya que el máximo de horas diarias asignadas es de 12 horas. Si observamos la tabla, en ningún momento se supera este límite, lo que garantiza que la carga de trabajo es manejable y se ajusta a las capacidades del equipo en cada sprint.
+
+| **Día**       | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|---------------|--------------|--------------|--------------|--------------|
+| **Lunes**     | 8            | 8            | 8            | 8            |
+| **Martes**    | 7,05333      | 10           | 8            | 8            |
+| **Miércoles** | 9,96         | 6            | 10           | 9,96         |
+| **Jueves**    | 9,67         | 8            | 10           | 9,68         |
+| **Viernes**   | 8            | 8            | 8            | 8            |
+| **Total -->** | **42,68333** | **40**       | **44**       | **43,64**    |
+
+![Gráfica de la viabilidad general del proyecto](https://drive.google.com/uc?export=view&id=1-l2isNuUVsxWxo_qduAEfdbJD0nEssoJ)
+
+
+[**Volver arriba**](#planificación-práctica-1)
+
 
 
 ## Conclusiones
