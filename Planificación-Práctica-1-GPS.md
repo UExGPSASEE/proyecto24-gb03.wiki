@@ -174,7 +174,7 @@ Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es
 En cada sprint, además, debemos contar todas las reuniones que se producen dentro de ellas. En nuestro caso, se tendrán por cada sprint 4 reuniones con una duración de 1 hora, con el propósito de seguir la metodología de una manera correcta y rápida.
 
 Por último, cada sprint está conformado por distintos **recursos épicos**, que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
-
+[**Volver arriba**](#planificación-práctica-1)
 
 ## Estimación del proyecto
 
