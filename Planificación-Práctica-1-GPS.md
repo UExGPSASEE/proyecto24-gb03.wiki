@@ -236,7 +236,7 @@ Estos requisitos no funcionales se habrán ido implementando junto con el requis
 
 ## Costes del proyecto
 
-Para la gestión y realización del proyecto se consta de varios recursos humanos los cuales serán encargados de realizar todas las tareas propuestas. Por ello, estos recursos tienen que tener un sueldo asociado a ello, el cual será el siguiente:
+Para la gestión y realización del proyecto se consta de varios recursos humanos los cuales serán encargados de realizar todas las tareas propuestas, donde los sueldos asociados a cada uno de ellos están regulados por el pago medio en España. Por ello, estos recursos tienen que tener un sueldo asociado a ello, el cual será el siguiente:
 
 | **Rol**               | **Nombre**             | **Presupuesto por hora (€)** |
 |-----------------------|------------------------|------------------------------|
