@@ -150,7 +150,6 @@ Todos los requisitos que se han ido reuniendo para la implementación del proyec
 
 A continuación se detalla una tabla con las horas disponibles de los recursos:
 
-## Disponibilidad de los recursos
 
 | **Nombre** | **Rol**                | **Horas por días** | **Otros proyectos** | **Tiempo personal** | **Actividades Scrum a la semana** | **Horas/Esfuerzo disponible al día** | **Horas/Esfuerzo a la semana** |
 |------------|------------------------|--------------------|---------------------|---------------------|------------------------------------|--------------------------------------|-------------------------------|
