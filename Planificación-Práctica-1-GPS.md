@@ -1,7 +1,16 @@
 # Planificación Práctica 1
 
 ## Definición de la empresa de desarrollo software
-La empresa de desarrollo está conformada por 4 estudiantes de las UEX que se dedicarán en dicho proyecto a hacer una planificación y desarrollo de una aplicación que sigue los pasos de desarrollo de la famosa aplicación “Netflix”. Dicha empresa está bajo acuerdo de un contrato donde se especifica el tiempo que se dedicará al proyecto o las medidas que se tomarán en caso de que no se cumpla.
+La empresa de desarrollo está conformada por 4 estudiantes de las UEX matriculados en el grado de informática de software que se dedicaran en dicho proyecto a hacer la planificación y desarrollo de una aplicación que sigue los pasos de desarrollo de la famosa aplicación “Netflix”.Esta planificación se desarrolla en la asignatura de GPS durante todo el curso dividendo los tiempo de creación en distintos sprint que serán nombrados posteriormente y la implementación de este se desarrolla en la asignatura de ASEE de la misma forma que la anterior.  Dicha empresa está bajo acuerdo de un contrato donde se especifica el tiempo que se dedicará al proyecto o las medidas que se se tomarán en caso de que no se cumpla.
+
+El equipo está compuesto por:
+- Alejandro Bofil
+- Alvaro Hidalgo
+- Francisco Moreno 
+- Antonio Jesús Sánchez 
+
+Cada uno de los integrantes tendrá su propio rol en la creación del proyecto que se dictara más tarde.
+
 
 [**Volver arriba**](#planificación-práctica-1)
 
