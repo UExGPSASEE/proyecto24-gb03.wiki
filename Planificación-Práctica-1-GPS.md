@@ -154,6 +154,28 @@ A continuación se detalla una tabla con las horas disponibles de los recursos:
 
 [**Volver arriba**](#planificación-práctica-1)
 
+##Definición de la planificación, adaptada al proceso de desarrollo a seguir
+Como se ha dicho anteriormente, la planificación elegida para dicho proyecto es **Scrum**, para ello dividiremos los sprints en 4, donde cada uno de estos durará 5 días, ya que las semanas disponibles para el desarrollo de la aplicación son 4.
+
+### Organización:
+
+- **Sprint 1** → Control de Usuarios.  
+  _Duración: 07/10/2024 - 11/10/2024_
+
+- **Sprint 2** → Control de contenido.  
+  _Duración: 14/10/2024 - 18/10/2024_
+
+- **Sprint 3** → Control de recomendaciones.  
+  _Duración: 21/10/2024 - 25/10/2024_
+
+- **Sprint 4** → Control de requisitos no funcionales.  
+  _Duración: 28/10/2024 - 01/11/2024_
+
+En cada sprint, además, debemos contar todas las reuniones que se producen dentro de ellas. En nuestro caso, se tendrán por cada sprint 4 reuniones con una duración de 1 hora, con el propósito de seguir la metodología de una manera correcta y rápida.
+
+Por último, cada sprint está conformado por distintos **recursos épicos**, que a su vez están compuestos por **historias de usuarios** que han de ser completadas en la duración del sprint. Esta parte será detallada en otro apartado de la documentación.
+
+
 ## Estimación del proyecto
 
 - **Número de sprint:** 4
