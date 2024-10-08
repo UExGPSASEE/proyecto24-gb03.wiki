@@ -127,31 +127,31 @@ En nuestro caso, hemos escogido **SCRUM** como proceso de desarrollo a seguir. H
 
 ## Justificación de las Relaciones de Requisitos
 
-### 1. Administración del sistema ➝ Gestión de usuarios
+**1. Administración del sistema ➝ Gestión de usuarios**  
 La **Administración del sistema** necesita supervisar y controlar la **Gestión de usuarios** para administrar la creación, modificación, o eliminación de cuentas, así como para asignar roles y manejar problemas relacionados con los perfiles de los usuarios.
 
-### 2. Administración del sistema ➝ Gestión de contenidos
+**2. Administración del sistema ➝ Gestión de contenidos**  
 La **Administración del sistema** es responsable de gestionar los contenidos, asegurando que la plataforma esté siempre actualizada. Esta relación permite a los administradores añadir, editar o eliminar películas y series, controlando así el catálogo que los usuarios pueden ver.
 
-### 3. Administración del sistema ➝ Suscripciones
+**3. Administración del sistema ➝ Suscripciones**  
 Los administradores deben poder gestionar las **Suscripciones** para supervisar los planes disponibles, ajustar precios y ofrecer nuevas opciones de suscripción. Esto asegura que los usuarios puedan tener acceso a los niveles de suscripción correctos según sus pagos.
 
-### 4. Gestión de usuarios ➝ Suscripciones
+**4. Gestión de usuarios ➝ Suscripciones**  
 La **Gestión de usuarios** está directamente vinculada con las **Suscripciones**, ya que cada usuario necesita gestionar su suscripción, activándola, cancelándola o cambiando de plan. Esta relación asegura que las cuentas de usuario estén vinculadas a los planes de suscripción que seleccionen.
 
-### 5. Gestión de usuarios ➝ Gestión de perfiles
+**5. Gestión de usuarios ➝ Gestión de perfiles**  
 Desde la **Gestión de usuarios** se gestiona la creación y administración de **Perfiles**. Cada cuenta puede tener varios perfiles, y esta relación permite que los usuarios personalicen y gestionen perfiles individuales dentro de una misma cuenta.
 
-### 6. Gestión de contenidos ➝ Navegación de contenido
+**6. Gestión de contenidos ➝ Navegación de contenido**  
 La **Gestión de contenidos** tiene una conexión directa con la **Navegación de contenido**, ya que los contenidos cargados en la plataforma deben estar disponibles y organizados para que los usuarios puedan navegar de manera eficiente por el catálogo de películas y series.
 
-### 7. Gestión de perfiles ➝ Interacción y personalización
+**7. Gestión de perfiles ➝ Interacción y personalización**  
 Cada perfil debe tener su propia **Interacción y personalización**, lo que permite que los usuarios personalicen su experiencia según sus preferencias. Esta relación asegura que cada perfil dentro de una cuenta tenga recomendaciones y listas de favoritos personalizadas.
 
-### 8. Suscripciones ➝ Navegación de contenido
+**8. Suscripciones ➝ Navegación de contenido**  
 Las **Suscripciones** influyen en la **Navegación de contenido**, ya que los usuarios solo pueden navegar por el contenido correspondiente a su plan de suscripción. Esto asegura que no intenten acceder a contenidos a los que no tienen derecho según el plan que han contratado.
 
-### 9. Navegación de contenido ➝ Interacción y personalización
+**9. Navegación de contenido ➝ Interacción y personalización**  
 La **Navegación de contenido** está relacionada con la **Interacción y personalización**, ya que las decisiones de los usuarios mientras navegan (como los contenidos que eligen ver o añadir a sus favoritos) impactan directamente en las recomendaciones personalizadas y la interacción futura con la plataforma.
 
 
