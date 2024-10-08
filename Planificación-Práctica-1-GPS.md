@@ -288,7 +288,11 @@ Y si queremos controlar los precios del proyecto según los sprints producidos, 
 
 ## Viabilidad por roles
 
-## Viabilidad del Scrum Master
+En esta sección analizamos la viabilidad de cada rol dentro del equipo, evaluando si las horas asignadas a cada miembro son suficientes para cumplir con sus responsabilidades. A través de gráficos y estimaciones, aseguramos que se respeten los límites de tiempo establecidos para cada rol, garantizando así la viabilidad del proyecto y el cumplimiento de los objetivos en los plazos estipulados. Además de esto también conseguimos no "quemar" a ningún integrante del equipo, evitando que trabaje más horas de las que tiene disponibles.
+
+## Viabilidad del Product Owner
+
+El Product Owner puede realizar como máximo 2 horas de trabajo diario. Si echamos un ojo a la gráfica nos damos cuenta que nunca las supera, por lo que la viabilidad del Product Owner es correcta.
 
 | **Día**      | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
 |--------------|--------------|--------------|--------------|--------------|
@@ -299,10 +303,61 @@ Y si queremos controlar los precios del proyecto según los sprints producidos, 
 | **Viernes**  | 2            | 2            | 2            | 2            |
 | **Total -->**| **8,17**     | **7**        | **8**        | **8,13**     |
 
-![Gráfica del Scrum Master](https://github.com/tu_usuario/tu_repositorio/blob/main/ruta/a/la/imagen.png?raw=true)
+![Gráfica del Product Owner](https://drive.usercontent.google.com/download?id=1r7dC4bUacdzJW6uGeocKL5mcRy1enUoT&export=view&authuser=0)
+
+
+## Viabilidad del Scrum Master
+
+El Scrum Master puede realizar como máximo 2 horas de trabajo diario. Al observar la gráfica, podemos ver que nunca excede este límite, lo que indica que la viabilidad del Scrum Master es adecuada."
+
+| **Día**       | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|---------------|--------------|--------------|--------------|--------------|
+| **Lunes**     | 2            | 2            | 2            | 2            |
+| **Martes**    | 1.33333      | 0            | 1            | 1            |
+| **Miércoles** | 1.8          | 1            | 2            | 1.5          |
+| **Jueves**    | 1.67         | 1            | 1            | 1.25         |
+| **Viernes**   | 2            | 2            | 2            | 2            |
+| **Total -->** | **8.13333**  | **6**        | **8**        | **7.75**     |
+
+![Gráfica del Scrum Master](https://drive.google.com/uc?export=view&id=14pxDXn0PyLphz0PCLedgFiYb9ZP84K49)
 
 
 
+## Viabilidad del Desarrollador Senior
+
+El Desarrollador Senior puede realizar hasta 4 horas de trabajo diario. Al revisar la gráfica, notamos que el desarrollador se mantiene dentro de este límite en todo momento, lo que garantiza la viabilidad del Desarrollador Senior.
+
+| **Día**       | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|---------------|--------------|--------------|--------------|--------------|
+| **Lunes**     | 2            | 2            | 2            | 2            |
+| **Martes**    | 2.4          | 4            | 3            | 3            |
+| **Miércoles** | 3.36         | 2.5          | 3            | 3.36         |
+| **Jueves**    | 3.5          | 3            | 4            | 3.5          |
+| **Viernes**   | 2            | 2            | 2            | 2            |
+| **Total -->** | **13.26**    | **13.5**     | **14**       | **13.86**    |
+
+![Gráfica del Desarrollador Senior](https://drive.google.com/uc?export=view&id=1BVKWclPMbf1GfGxKO4iuUoWg8iCR8e-P)
+
+
+
+## Viabilidad del Desarrollador Junior
+
+El Desarrollador Junior tiene la capacidad de trabajar hasta 4 horas por día. Al observar la gráfica, vemos que no excede este tiempo en ningún momento, lo que asegura que la viabilidad del Desarrollador Junior es correcta.
+
+| **Día**       | **Sprint 1** | **Sprint 2** | **Sprint 3** | **Sprint 4** |
+|---------------|--------------|--------------|--------------|--------------|
+| **Lunes**     | 2            | 2            | 2            | 2            |
+| **Martes**    | 2.32         | 4            | 3            | 3            |
+| **Miércoles** | 3.3          | 2.5          | 3            | 3.3          |
+| **Jueves**    | 3.5          | 3            | 4            | 3.6          |
+| **Viernes**   | 2            | 2            | 2            | 2            |
+| **Total -->** | **13.12**    | **13.5**     | **14**       | **13.9**     |
+
+![Gráfica del Desarrollador Junior](https://drive.google.com/uc?export=view&id=1F7JUAZm06KB6qIgnllk0xkU_eGuTIHM-)
+
+[**Volver arriba**](#planificación-práctica-1)
+
+## Viabilidad de trabajo
 
 
 ## Conclusiones
