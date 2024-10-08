@@ -146,8 +146,6 @@ Teniendo en cuenta la granularidad de requisitos, hemos dividido los requisitos 
 
 ## Disponibilidad de los recursos
 
-Todos los requisitos que se han ido reuniendo para la implementación del proyecto han de ser completados por los distintos recursos que componen el equipo como se ha mencionado anteriormente en la planificación, por ello se ha de organizar las horas disponibles que tengan dicho componente con los requisitos que hay que cumplir.
-
 A continuación se detalla una tabla con las horas disponibles de los recursos:
 
 
