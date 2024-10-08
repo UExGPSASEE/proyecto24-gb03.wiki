@@ -280,3 +280,7 @@ Y si queremos controlar los precios del proyecto según los sprints producidos, 
 
 
 
+## Conclusiones
+Hemos definido claramente la idea de la aplicación, lo cual nos ha permitido resolver posibles dudas sobre su funcionamiento. Los requisitos se han desglosado explícitamente, asignando las horas de trabajo correspondientes y estimando el esfuerzo necesario para cumplir con ellos. Con esta información, hemos planificado cada uno de los sprints, distribuyendo las tareas a lo largo de los 4 ciclos de desarrollo.
+Asimismo, hemos definido las funciones de cada requisito y sus relaciones, lo que facilita el diseño de la arquitectura de la aplicación. Además, hemos establecido un orden de prioridad para centrarnos primero en los requisitos más esenciales y garantizar que las funciones críticas sean desarrolladas con antelación.
+Por último, hemos estimado los costes tanto a nivel de recursos humanos como técnicos, concluyendo que el proyecto es viable tanto en términos económicos como de tiempo. Este análisis se basa en un cálculo del tiempo estimado para implementar los requisitos, teniendo en cuenta posibles ajustes y revisiones durante el proceso.
