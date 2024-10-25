@@ -60,15 +60,18 @@ Al finalizar todos los sprints, el equipo realizó una reunión para revisar el 
 
 ### Sprint 2
 
-![Backlog del Sprint 2] (https://drive.google.com/file/d/1BupYGBedLYbWAafnjmNv2ZYQyl2LrEJ9/view?usp=sharing)
+![Imagen 2](https://drive.google.com/uc?export=view&id=1BupYGBedLYbWAafnjmNv2ZYQyl2LrEJ9)
+
 
 ### Sprint 3
 
-![Backlog del Sprint 3] (https://drive.google.com/file/d/1A6GM4ZaBx5__W1Tb-SRaHYr6zceSm5wJ/view?usp=sharing)
+![Imagen 3](https://drive.google.com/uc?export=view&id=1A6GM4ZaBx5__W1Tb-SRaHYr6zceSm5wJ)
+
 
 ### Sprint 4
 
-![Backlog del Sprint 4] (https://drive.google.com/file/d/1Iv6dwFRTShFmoooZucRJyAg3NVBYso4q/view?usp=sharing)
+![Imagen 4](https://drive.google.com/uc?export=view&id=1Iv6dwFRTShFmoooZucRJyAg3NVBYso4q)
+
 
 Cada Sprint cuenta con Historias de Usuario, que están organizadas y vinculadas a su respectiva Tarea Épica. Además, se incluyen Historias de Usuario predefinidas para el proceso de SCRUM, como _Sprint Grooming_, _Sprint Planning_, _Sprint Review_ y _Sprint Retrospective_.
 
@@ -78,7 +81,8 @@ Cada Sprint cuenta con Historias de Usuario, que están organizadas y vinculadas
 
 Para realizar un seguimiento del progreso y verificar que todos los Sprints han sido implementados correctamente, se utilizó un cronograma. Este cronograma permite una visualización rápida del estado de cada tarea y asegura que todos los aspectos del proyecto cumplen con las expectativas de tiempo y calidad.
 
-![Imagen del cronograma completo] (https://drive.google.com/file/d/1oCyHQBMnfT7Ct33C99Mc4Xvsf1sefrvL/view?usp=sharing)
+![Imagen 5](https://drive.google.com/uc?export=view&id=1oCyHQBMnfT7Ct33C99Mc4Xvsf1sefrvL)
+
 
 ---
 
