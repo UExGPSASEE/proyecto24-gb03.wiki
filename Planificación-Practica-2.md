@@ -78,6 +78,8 @@ Cada Sprint cuenta con Historias de Usuario, que están organizadas y vinculadas
 
 Para realizar un seguimiento del progreso y verificar que todos los Sprints han sido implementados correctamente, se utilizó un cronograma. Este cronograma permite una visualización rápida del estado de cada tarea y asegura que todos los aspectos del proyecto cumplen con las expectativas de tiempo y calidad.
 
+![Imagen del cronograma completo] (https://drive.google.com/file/d/1oCyHQBMnfT7Ct33C99Mc4Xvsf1sefrvL/view?usp=sharing)
+
 ---
 
 ## Conclusión
