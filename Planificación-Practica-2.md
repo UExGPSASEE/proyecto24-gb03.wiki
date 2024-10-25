@@ -54,6 +54,22 @@ Al finalizar todos los sprints, el equipo realizó una reunión para revisar el 
 | Sprint 3   | Francisco Moreno Velez      | Control de Recomendaciones  |
 | Sprint 4   | Alejandro Bofill González   | Requisitos No Funcionales   |
 
+### Sprint 1
+
+![Backlog del Sprint 1] (https://drive.google.com/file/d/1zVVZCQUA0c0zlzwWHe6b5UZ3LZDMKnga/view?usp=sharing)
+
+### Sprint 2
+
+![Backlog del Sprint 2] (https://drive.google.com/file/d/1BupYGBedLYbWAafnjmNv2ZYQyl2LrEJ9/view?usp=sharing)
+
+### Sprint 3
+
+![Backlog del Sprint 3] (https://drive.google.com/file/d/1A6GM4ZaBx5__W1Tb-SRaHYr6zceSm5wJ/view?usp=sharing)
+
+### Sprint 4
+
+![Backlog del Sprint 4] (https://drive.google.com/file/d/1Iv6dwFRTShFmoooZucRJyAg3NVBYso4q/view?usp=sharing)
+
 Cada Sprint cuenta con Historias de Usuario, que están organizadas y vinculadas a su respectiva Tarea Épica. Además, se incluyen Historias de Usuario predefinidas para el proceso de SCRUM, como _Sprint Grooming_, _Sprint Planning_, _Sprint Review_ y _Sprint Retrospective_.
 
 ---
