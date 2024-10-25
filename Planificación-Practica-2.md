@@ -56,7 +56,7 @@ Al finalizar todos los sprints, el equipo realizó una reunión para revisar el 
 
 ### Sprint 1
 
-[Backlog del Sprint 1] (https://drive.google.com/file/d/1zVVZCQUA0c0zlzwWHe6b5UZ3LZDMKnga/view?usp=sharing)
+![Backlog del Sprint 1] (https://drive.google.com/uc?export=view&id=1zVVZCQUA0c0zlzwWHe6b5UZ3LZDMKnga)
 
 ### Sprint 2
 
