@@ -52,7 +52,7 @@ Al finalizar todos los sprints, el equipo realizó una reunión para revisar el 
 | Sprint 1   | Antonio Jesús Sánchez Gil   | Control de Usuarios         |
 | Sprint 2   | Álvaro Hidalgo Rodríguez    | Control de Contenidos       |
 | Sprint 3   | Francisco Moreno Velez      | Control de Recomendaciones  |
-| Sprint 4   | Alejandro Bofill González   | Requisitos No Funcionales   |
+| Sprint 4   | Alejandro Bofill González   | Revisión y Profundización de Requisitos No Funcionales   |
 
 ### Sprint 1
 
@@ -69,6 +69,8 @@ Al finalizar todos los sprints, el equipo realizó una reunión para revisar el 
 
 
 ### Sprint 4
+
+Destacar que este sprint no es una implementación directa de los requisitos no funcionales (ya que estos se habrán ido implementando a lo largo del desarrollo). En este sprint se realizarán implementaciones de algunas partes fundamentales de estos requisitos, como la implementación de un middleware para proteger ciertas rutas de la API, y también se harán revisiones exhaustivas comprobando que estos requisitos se cumplen. Dicho de otro modo, este sprint se dedicará de manera general a pulir el proyecto al completo.
 
 ![Imagen 4](https://drive.google.com/uc?export=view&id=1Iv6dwFRTShFmoooZucRJyAg3NVBYso4q)
 
