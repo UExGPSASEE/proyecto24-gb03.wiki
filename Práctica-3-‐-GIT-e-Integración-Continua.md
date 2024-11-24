@@ -56,7 +56,7 @@ Esta división permite que el equipo trabaje de manera modular, asignando tareas
 
 Para realizar los commits, hemos seguido el flujo de trabajo de Gitflow, comenzando con la creación de una rama principal llamada Develop, de la cual parten las ramas correspondientes a cada historia de usuario. Estas ramas se han generado a partir de Develop al inicio de cada sprint. En nuestro caso, al trabajar con un sprint por componente, todas las ramas de cada repositorio fueron creadas simultáneamente al comienzo del sprint.
 
-Este enfoque nos ha planteado un desafío en las tareas que dependían de otras, ya que fue necesario incorporar manualmente los cambios de la rama Develop a la rama de la tarea antes de iniciar su desarrollo. Esto impidió que pudiéramos traer nuevamente los cambios actualizados de Develop al final del desarrollo para verificar la compatibilidad y el correcto funcionamiento del código.
+Este enfoque nos ha ocasionado que en las tareas que eran dependientes de otras hemos tenido que llevar lo que había en la rama Develop a la rama de la tarea antes de comenzar con el desarrollo de la misma, impidiéndonos traer de nuevo la rama Develop al final del desarrollo de la tarea. 
 
 En contraste, para las ramas que no dependían directamente de otras tareas, se realizó un merge de la rama Develop antes de finalizar la implementación de cada tarea. Esto permitió comprobar que la integración funcionara correctamente antes de completar el desarrollo y preparar la tarea para su integración final.
 
