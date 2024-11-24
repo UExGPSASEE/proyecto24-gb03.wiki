@@ -3,6 +3,7 @@ En esta sesión se ha enfocado la creación y organización de la aplicación �
 Una vez creado el proyecto por el Sr blanco (Alejandro Bofill), nos encargamos de dividir el trabajo entre los 4 integrantes del grupo. Para la división del trabajo al tener que organizar 4 sprints , cada uno se encargaría de realizar uno y si alguno necesitaba, ayuda pedirla a todo el grupo.
 Acabada la sesión de informe, se completo el esqueleto de los requisitos épicos y algunas historias de usuarios, además también se incluyo algunas tareas de historias de usuarios en la aplicación.
 
+---
 
 # Informe 21/10/2024
 Para la realización de dicha práctica el equipo ha trabajo en casa en “Jira” para poder avanzar el máximo posible en la entrega programada y poder plantear las dudas que fuera necesaria para la continuidad de la tarea.
@@ -13,6 +14,8 @@ Dependencias entre las diferentes historias de usuario
 Tarea del planteamiento del sprint 
 Una vez realizada todas las dudas al profesorado se integraron todos los apartados faltantes en el proyecto, haciendo que solo queden toques pequeños para finalizarlo por completo.
 Decir que hemos estado trabajando los 4 simultáneamente en el mismo equipo al tener unas dudas tan especificas.
+
+---
 
 # Informe 28/10/2024
 
