@@ -91,3 +91,9 @@ Respecto a los commits, se ha realizado un commit por subtarea asignada a cada t
 ![Árbol de versiones](https://drive.google.com/uc?id=1RV-Nnolf0ZShC4OloIGP6J3ldxQYI80c)
 ![Árbol de versiones](https://drive.google.com/uc?id=1TSdA6pOshkUrwi1C6KElqIgnEoRyllKM)
 
+## Extra
+
+Se detectó al final del proyecto un fallo en el cliente en la carga de imágenes de las series. Para arreglar este fallo decidimos crear una nueva rama hotfix en el main del repositorio correspondiente. 
+
+
+![Árbol de versiones](https://drive.google.com/uc?id=1cPHCIUQ1MbNGL2Ge_Gbg_Bhpg5HhqBGp)
