@@ -69,8 +69,18 @@ Respecto a los commits, se ha realizado un commit por subtarea asignada a cada t
 ![Árbol de versiones](https://drive.google.com/uc?id=1lLQdNQ1tEjIRcZAiimJxE2rKHGzA7j8H)
 
 
-*(Se incluirá el esquema de los commits realizados en el repositorio una vez completado).* 
+### Mapa de proyecto24-gb03-Contenido
 
----
+![Árbol de versiones](https://drive.google.com/uc?id=1K80x1waG-HBoXx_By7WmmDzMS2dgTtQD)
 
-Este documento establece las bases para la organización y seguimiento de la práctica, asegurando un flujo de trabajo eficiente en el equipo.
+
+### Mapa de proyecto24-gb03-InteraccionYPersonalizacion
+
+![Árbol de versiones](https://drive.google.com/uc?id=1ezukHQaysdPJWZPxpOlL2xCtA0kh5sXQ)
+
+### Mapa de proyecto24-gb03-cliente
+
+![Árbol de versiones](https://drive.google.com/uc?id=1s4g7GIVkHbsIrfmOEKzVd-oDMuPEqS_K)
+![Árbol de versiones](https://drive.google.com/uc?id=1RV-Nnolf0ZShC4OloIGP6J3ldxQYI80c)
+![Árbol de versiones](https://drive.google.com/uc?id=1TSdA6pOshkUrwi1C6KElqIgnEoRyllKM)
+
