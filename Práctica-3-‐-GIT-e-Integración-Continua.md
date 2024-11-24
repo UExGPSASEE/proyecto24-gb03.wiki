@@ -12,14 +12,17 @@ Cabe mencionar que debido a que en la asignatura de ASEE se inició la implement
 ## Creación de Tareas de las Historias de Usuario
 Como primer paso, se definieron las tareas correspondientes a las historias de usuario creadas en la práctica anterior. Estas tareas están diseñadas para respetar la planificación establecida en **ProjectLibre**, asegurando un balance adecuado en la carga de trabajo entre los miembros del equipo.
 
-### Clasificación de tareas
-Las tareas se han dividido en dos categorías según la implementación de la aplicación de ASEE:
+### Clasificación de subtareas
+Las subtareas se han dividido principalmente en dos categorías según la implementación de la aplicación de ASEE:
 1. **Back-End**: Desarrollo y funcionalidades del lado del servidor.
 2. **Front-End**: Desarrollo de la interfaz de usuario.
 
-En casos donde una historia de usuario contiene más de dos tareas, estas se asignan orientadas al **Back-End** o al **Front-End**, según corresponda.
 
-**Ejemplo de trabajo realizado:** *(pendiente incluir ejemplo específico).*
+**Ejemplo de trabajo realizado:** 
+
+![Descripción de la imagen](https://drive.google.com/uc?id=1BzhxrbnzC5FFNvxRT-RqYFoJ4Y8kTWrA)
+
+Aparte de utilizar principalmente estas dos categorías cabe mencionar que en algunas tareas se han definido subtareas más específicas diferentes a las ya comentadas.
 
 ---
 
@@ -34,6 +37,10 @@ Para garantizar una integración eficiente con GIT y facilitar la implementació
 La extensión JIRA en VS Code presenta una interfaz que muestra todas las tareas asignadas, proporcionando un flujo de trabajo constante y organizado. Esto permite al equipo:
 - Realizar subidas al repositorio correspondiente según la tarea.
 - Gestionar el trabajo de forma separada para cada componente del proyecto.
+
+
+![Descripción de la imagen](https://drive.google.com/uc?id=1KFLA8fa4HZJrRHieWik0Z9h9-cNHWem5)
+
 
 ### Estructura de repositorios:
 Dado que el proyecto se divide en tres componentes principales, el equipo ha decidido crear un repositorio por cada componente. De esta forma, se garantiza que el trabajo esté claramente delimitado y accesible para todos los integrantes.
@@ -62,7 +69,7 @@ En contraste, para las ramas que no dependían directamente de otras tareas, se 
 
 Respecto a los commits, se ha realizado un commit por subtarea asignada a cada tarea, resultando esto en un commit por subtarea en cada rama del repositorio. Aparte de estos commits de substareas también se han realizado commits al hacer merge entre las distintas ramas, utilizando la opción non-fast-forward para que estos cambios se vean reflejados. Debido a que nuestro IDE utilizado no proporcionaba la opción de mensaje personalizado en los commits al hacer merge, no hemos podido poner mensajes más adecuados a estos commits.
 
-## Mapa de Commits Realizado en GitHub *(pendiente por realizar)*
+## Mapa de Commits Realizado en GitHub 
 
 ### Mapa de proyecto24-gb03-UsuariosYSuscripciones
 
