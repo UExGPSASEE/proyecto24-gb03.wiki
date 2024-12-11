@@ -11,6 +11,7 @@
 
 
 # Componente de Contenido
+Este componente esta a cargo del alumno Antonio Jesús Sánchez Gil
 
 ### Introducción  
 En esta práctica se utilizará la herramienta *SonarCloud* para automatizar la evaluación de la calidad del código. Esto ayudará a mejorar la calidad del proyecto y a prevenir posibles errores futuros.  
