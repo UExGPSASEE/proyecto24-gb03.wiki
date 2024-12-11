@@ -9,6 +9,10 @@
       4. [Error 4: Importación de librerías innecesarias](#4-error-importación-de-librerías-innecesarias)  
    3. [Creación de las ramas](#creación-de-las-ramas)  
 2. [Componente de Cliente](#Cliente)  
+   1. [Pasos Iniciales](#pasos-iniciales) 
+   2. [Incidencias a Corregir](#incidencias-a-corregir) 
+   3. [Correcciones](#correciones)
+   4. [Resultado Final](#resultado-final)  
 
 
 # Componente de Contenido
@@ -84,6 +88,8 @@ Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma per
 
 
 # Cliente
+
+Este componente corre a cargo de Álvaro Hidalgo Rodríguez
 
 Durante esta práctica se han corregido diferentes problemas que ha propuesto SonarCloud para poder mejorar el código respecto al servicio del cliente.
 
