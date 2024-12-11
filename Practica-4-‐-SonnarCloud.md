@@ -35,6 +35,8 @@ En este caso, se detectó que un mismo comentario se repitió cinco veces, lo cu
 
   ![1º Resuelto](https://drive.google.com/uc?id=1h5JbEHmr3ggSfFKPla4zmp98CPLI36fX)
 
+Estos comentarios hacen referencias al metodo donde se han producido el error, esto tiene como objetivo el saber en que método en especifico esta creando el problema.
+
 #### 2. Error: Variable no utilizada  
 
   ![2º Error](https://drive.google.com/uc?id=1r2cQdc__2mbUIcKWUm7iB7mSzDOsJ2j-)
