@@ -8,6 +8,7 @@
       3. [Error 3: Falta de explicaciones en el código](#3-error-falta-de-explicaciones-en-el-código)  
       4. [Error 4: Importación de librerías innecesarias](#4-error-importación-de-librerías-innecesarias)  
    3. [Creación de las ramas](#creación-de-las-ramas)  
+2. [Componente de Cliente](#Cliente)  
 
 
 # Componente de Contenido
