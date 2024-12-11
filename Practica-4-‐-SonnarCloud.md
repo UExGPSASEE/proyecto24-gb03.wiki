@@ -89,7 +89,7 @@ Durante esta práctica se han corregido diferentes problemas que ha propuesto So
 ## Pasos Iniciales
 
 Para comenzar, hemos creado un fork del proyecto del cliente para realizar los cambios necesarios.
-![fork](https://drive.google.com/uc?id=149_7A5vbMnkGtMWiccjsKX8NamRGRnOI)
+![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
 
 
 Sobre este proyecto se han configurado las GitHub Actions para que, cuando se detecte un cambio en la rama `main`, se vuelva a ejecutar el análisis. En un estado inicial, el análisis muestra **95 posibles fallos a corregir**.
