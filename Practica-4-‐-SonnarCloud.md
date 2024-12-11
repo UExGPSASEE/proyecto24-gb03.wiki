@@ -123,23 +123,23 @@ Una vez hecho el merge con `main` de la rama correspondiente, se lanza la GitHub
 ### 2. Corrección de Imports Innecesarios
 
 Se corrigieron los imports innecesarios en `admin/page.tsx`. Se resolvieron **dos errores** relacionados con la duplicidad de imports.
-![imports innecesarios](https://drive.google.com/uc?id=1H8xEm9DV7kqkHMFcJkWPN3sVB2nCwGZX)
+![imports innecesarios](https://drive.google.com/uc?id=1b-g--WV6fY8Yfn9Uf1n7mB_vt1GjECUQ)
 
 Después de realizar el merge de la rama `admin` con la rama `main`, se vuelve a lanzar la GitHub Action. Al realizar el análisis, se observa que se han reducido **dos incidencias más**.
 
-![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
+![estado incidencias](https://drive.google.com/uc?id=1qAC6Rxz-InRopjrDLOqWH_dTVvdH2fGV)
 
 ### 3. Corrección de Imports Duplicados
 
 La solución consistió en borrar el import duplicado, ya que no era utilizado en el código.
 
 Al eliminar el import, también se corrigieron las incidencias relacionadas con el uso de imports innecesarios, lo que contribuyó a reducir aún más el número total de incidencias.
-![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
+![estado incidencias](https://drive.google.com/uc?id=1p9Y1_CJxRvzGeuZ9yIrFeo7jxZRZ5dEU)
 
 ---
 
 ## Resultado Final
 
 Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud muestra un número significativamente menor de incidencias en el código del cliente.
-![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
+
 
