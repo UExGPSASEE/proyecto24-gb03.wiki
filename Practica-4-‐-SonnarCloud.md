@@ -11,7 +11,7 @@
 2. [Componente de Cliente](#Cliente)  
    1. [Pasos Iniciales](#pasos-iniciales) 
    2. [Incidencias a Corregir](#incidencias-a-corregir) 
-   3. [Correcciones](#correciones)
+   3. [Correcciones](#correcciones)
    4. [Resultado Final](#resultado-final)  
 
 
