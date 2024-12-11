@@ -77,3 +77,61 @@ En la siguiente imagen se puede observar cómo quedó configurado el repositorio
   ![Foto SourceTree](https://drive.google.com/uc?id=1Hlpw1P60bxZF2PsrmoHxHcvTlm546xMx)
 
 Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma persona (en este caso, yo mismo). Cada cambio fue probado y validado en su respectiva rama antes de integrarlo en la rama principal para garantizar su correcto funcionamiento.  
+
+
+
+
+
+# Cliente
+
+Durante esta práctica se han corregido diferentes problemas que ha propuesto SonarCloud para poder mejorar el código respecto al servicio del cliente.
+
+## Pasos Iniciales
+
+Para comenzar, hemos creado un fork del proyecto del cliente para realizar los cambios necesarios.
+(https://drive.google.com/file/d/149_7A5vbMnkGtMWiccjsKX8NamRGRnOI/view?usp=sharing)
+
+Sobre este proyecto se han configurado las GitHub Actions para que, cuando se detecte un cambio en la rama `main`, se vuelva a ejecutar el análisis. En un estado inicial, el análisis muestra **95 posibles fallos a corregir**.
+
+---
+
+## Incidencias a Corregir
+
+Durante esta práctica se van a corregir las siguientes 4 incidencias:
+
+1. **Imports innecesarios**
+2. **Declaración de variable incorrecta**
+3. **Imports duplicados**
+
+---
+
+## Correcciones
+
+### 1. Corrección de la Variable Incorrecta
+
+La variable incorrecta fue localizada en el archivo `login/page.tsx`. 
+
+Una vez hecho el merge con `main` de la rama correspondiente, se lanza la GitHub Action y, al realizar el análisis de nuevo con SonarQube, se observa que se ha reducido **una incidencia**.
+
+---
+
+### 2. Corrección de Imports Innecesarios
+
+Se corrigieron los imports innecesarios en `admin/page.tsx`. Se resolvieron **dos errores** relacionados con la duplicidad de imports.
+
+Después de realizar el merge de la rama `admin` con la rama `main`, se vuelve a lanzar la GitHub Action. Al realizar el análisis, se observa que se han reducido **dos incidencias más**.
+
+---
+
+### 3. Corrección de Imports Duplicados
+
+La solución consistió en borrar el import duplicado, ya que no era utilizado en el código.
+
+Al eliminar el import, también se corrigieron las incidencias relacionadas con el uso de imports innecesarios, lo que contribuyó a reducir aún más el número total de incidencias.
+
+---
+
+## Resultado Final
+
+Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud muestra un número significativamente menor de incidencias en el código del cliente.
+
