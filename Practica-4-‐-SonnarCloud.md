@@ -94,45 +94,52 @@ Para comenzar, hemos creado un fork del proyecto del cliente para realizar los c
 
 Sobre este proyecto se han configurado las GitHub Actions para que, cuando se detecte un cambio en la rama `main`, se vuelva a ejecutar el análisis. En un estado inicial, el análisis muestra **95 posibles fallos a corregir**.
 
----
+![Estado Inicial](https://drive.google.com/uc?id=1cLP6pbUFU29a0kK4wl9PGcrSDNhHG7fs)
 
 ## Incidencias a Corregir
 
 Durante esta práctica se van a corregir las siguientes 4 incidencias:
 
 1. **Imports innecesarios**
+![Incidencia 1](https://drive.google.com/uc?id=1gnYv0oN3DZ9KLQLGOn_gVpff4NSjG3pS)
 2. **Declaración de variable incorrecta**
+![Incidencia 2](https://drive.google.com/uc?id=149_7A5vbMnkGtMWiccjsKX8NamRGRnOI)
 3. **Imports duplicados**
+![Incidencia 3](https://drive.google.com/uc?id=1aUIpjBir0GXpM6fEzH838OKmk5gsvXKu)
 
 ---
 
 ## Correcciones
 
 ### 1. Corrección de la Variable Incorrecta
+![Variable Incorrecta](https://drive.google.com/uc?id=1jxbNXtjoPyiriIA7KnlBATVN62KGB4D0)
 
 La variable incorrecta fue localizada en el archivo `login/page.tsx`. 
 
 Una vez hecho el merge con `main` de la rama correspondiente, se lanza la GitHub Action y, al realizar el análisis de nuevo con SonarQube, se observa que se ha reducido **una incidencia**.
 
----
+![Correción 1](https://drive.google.com/uc?id=1H8xEm9DV7kqkHMFcJkWPN3sVB2nCwGZX)
 
 ### 2. Corrección de Imports Innecesarios
 
 Se corrigieron los imports innecesarios en `admin/page.tsx`. Se resolvieron **dos errores** relacionados con la duplicidad de imports.
+![imports innecesarios](https://drive.google.com/uc?id=1H8xEm9DV7kqkHMFcJkWPN3sVB2nCwGZX)
 
 Después de realizar el merge de la rama `admin` con la rama `main`, se vuelve a lanzar la GitHub Action. Al realizar el análisis, se observa que se han reducido **dos incidencias más**.
 
----
+![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
 
 ### 3. Corrección de Imports Duplicados
 
 La solución consistió en borrar el import duplicado, ya que no era utilizado en el código.
 
 Al eliminar el import, también se corrigieron las incidencias relacionadas con el uso de imports innecesarios, lo que contribuyó a reducir aún más el número total de incidencias.
+![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
 
 ---
 
 ## Resultado Final
 
 Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud muestra un número significativamente menor de incidencias en el código del cliente.
+![fork](https://drive.google.com/uc?id=1bwsWqbAbX5HPE-eIFGr7e9Nu_3d08rKv)
 
