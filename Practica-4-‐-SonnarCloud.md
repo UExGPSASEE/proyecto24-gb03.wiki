@@ -195,7 +195,7 @@ Aquí se puede encontrar el error (falta de comentarios a la hora de implementar
 ![Error Inicial Displays_DA en Visual](https://drive.google.com/uc?id=17k4AM-zL9bRmHTdEqajVRSQtIt0NhjQ6)
 
 **Solución implementada:**  
-Para solucionarlo, se añadió un comentario explicativo, en este caso el comentario añadido es "Clase para acceder a la tabla Display d ela base de datos".
+Para solucionarlo, se añadió un comentario explicativo, en este caso el comentario añadido es "Clase para acceder a la tabla Display de la base de datos".
 ![Error Corregido Displays_DA](https://drive.google.com/uc?id=1l_Oj-AHUc7pYKpmlGrWCkxGQX_NALMbX)
 
 ### 2. Segundo Error
