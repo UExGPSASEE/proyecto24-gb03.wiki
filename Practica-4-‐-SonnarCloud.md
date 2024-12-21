@@ -15,6 +15,8 @@
    4. [Resultado Final](#resultado-final)  
 
 
+
+
 # Componente de Contenido
 Este componente esta a cargo del alumno Antonio Jesús Sánchez Gil
 
@@ -149,62 +151,4 @@ Al eliminar el import, también se corrigieron las incidencias relacionadas con 
 
 Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud muestra un número significativamente menor de incidencias en el código del cliente.
 
-1. Preparación del Proyecto
-Realiza un fork del proyecto de Interacción y Personalización.
-Introduce el proyecto en la aplicación Sonar Cloud para analizarlo y detectar errores.
-2. Errores Detectados en Sonar Cloud
-Al realizar el análisis en Sonar Cloud, se detectaron varios errores en el código. De estos, se han seleccionado cuatro errores para corregir, cumpliendo los siguientes criterios:
 
-Dos errores asociados a tu nombre.
-Dos errores con nivel de gravedad High.
-3. Corrección de Errores
-Proceso General
-Crear subtareas en Jira: Para cada error seleccionado, crea una subtarea asociada a tu nombre.
-Gestionar ramas en Git: Desde Visual Studio Code, crea una rama para cada subtarea.
-Realizar commits específicos: Corrige cada error en su respectiva rama, realiza un commit, y luego integra los cambios a la rama develop.
-A continuación, se describen los errores seleccionados y sus correcciones:
-
-Error 1: Comentario en Displays_DA
-Descripción: Se detectó un error en la clase Displays_DA.
-Solución: Se añadió un comentario adecuado para solucionar el error.
-python
-Copiar código
-# Comentario que explica la corrección realizada
-Estado: Error solucionado.
-
-Error 2: Eliminación de id_usuario
-Descripción: El atributo id_usuario no se utiliza en el código.
-Solución: Se eliminó el atributo innecesario para mejorar la limpieza del código.
-
-Estado: Aquí estaría solucionado.
-
-Error 3: Importación de Módulos Necesarios
-Descripción: Se importaron módulos innecesarios.
-Solución: Solo se importaron los módulos realmente necesarios.
-python
-Copiar código
-
-Estado: Corrección realizada con los imports necesarios.
-
-Error 4: Corrección en base_model
-Descripción: En la clase base_model, existe un error en una comparación lógica.
-Solución: Se corrigió el código, reemplazando not con el operador !=.
-Antes:
-
-python
-Copiar código
-return not self == other
-Después:
-
-python
-Copiar código
-return self != other
-Estado: Error solucionado.
-
-4. Errores Propios
-Finalmente, se corrigieron los errores asociados a tu nombre. Estos errores se manejaron siguiendo los pasos descritos anteriormente:
-
-Crear subtareas.
-Crear ramas específicas para cada error.
-Realizar commits claros y detallados.
-Nota: Documenta aquí los detalles específicos de los errores asociados a tu nombre.
