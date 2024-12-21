@@ -216,7 +216,8 @@ Para corregirlo, se eliminó ese parámetro.
 
 
 ### 3. Tercer Error
-Se detectó que se estaban importando módulos innecesarios en una clase. 
+Se detectó que se estaban importando módulos innecesarios en una clase.
+ 
 **Error detectado:**  
 ![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
