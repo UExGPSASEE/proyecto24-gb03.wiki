@@ -182,10 +182,10 @@ Desde el entorno de desarrollo (Visual Studio Code), se crearon ramas correspond
 Tras solucionar cada error, se realizó el commit pertinente en la rama asignada y posteriormente se integró en la rama develop.
 
 ## Corrección de errores
-### 1. Primer Error
-En la clase Displays_DA, se detectó un problema relacionado con la falta de comentarios para tener más claro el código y que se pueda entender perfectamente. 
+### 1. Primer Error 
 
 **Error detectado:**  
+En la clase Displays_DA, se detectó un problema relacionado con la falta de comentarios para tener más claro el código y que se pueda entender perfectamente.
 ![Error Inicial Displays_DA en Sonar](https://drive.google.com/uc?id=1kBbkThVTIqF4ZFprmFcGHwQdRg5VYgh0)
 
 ![Error Inicial Displays_DA en Sonar2](https://drive.google.com/uc?id=1UDuryO5oQcJnTvaPIfgYIBqlAopE9vT0)
@@ -199,9 +199,9 @@ Para solucionarlo, se añadió un comentario explicativo, en este caso el coment
 ![Error Corregido Displays_DA](https://drive.google.com/uc?id=1l_Oj-AHUc7pYKpmlGrWCkxGQX_NALMbX)
 
 ### 2. Segundo Error
-Se identificó que la variable "id_usuario" estaba declarada pero no utilizada en el código. 
 
 **Error detectado:**  
+Se identificó que la variable "id_usuario" estaba declarada pero no utilizada en el código. 
 ![Error Inicial Recomendaciones_DA1 en Sonar](https://drive.google.com/uc?id=1XfixZz1w0GcoBAy_h8aMYnXVAQ9jFim6)
 
 ![Error Inicial Recomendaciones_DA1 en Sonar2](https://drive.google.com/uc?id=1RJYA9AqYnsPj0QuVUxMmphpn5jNRv-0K)
@@ -216,9 +216,9 @@ Para corregirlo, se eliminó ese parámetro.
 
 
 ### 3. Tercer Error
-Se detectó que se estaban importando módulos innecesarios en una clase.
  
-**Error detectado:**  
+**Error detectado:**
+Se detectó que se estaban importando módulos innecesarios en una clase.  
 ![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
 ![Error Inicial database_setup en Sonar2](https://drive.google.com/uc?id=1cLqrpmCPnXbKwFP2-SPrChpPPI0mFyhu)
@@ -232,9 +232,9 @@ La solución consiste en eliminar "from sqlalchemy import *", y escribir en el c
 ![Error Corregido database_setup](https://drive.google.com/uc?id=1HDde1WKLOTEHgrKIkZPU9OG-AYG5LNr4)
 
 ### 4. Cuarto Error
-En la clase Base_Model, se encontró un operador lógico mal empleado ("not"). 
 
 **Error detectado:**  
+En la clase Base_Model, se encontró un operador lógico mal empleado ("not"). 
 ![Error Inicial base_model_ en Sonar](https://drive.google.com/uc?id=1jSUTswm4cQlT_o_rUcmHAsGlTPHOA4cY)
 
 **Error en el Visual:**  
