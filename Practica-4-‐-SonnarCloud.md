@@ -158,17 +158,20 @@ Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud 
 
 
 # Componente de Interacción y Personalización
+
+Este componente corre a cargo de Francisco Moreno Vélez
+
 ## Breve Introducción
 Para esta práctica, se realizó un fork del proyecto principal de Interacción y Personalización. Este proyecto se configuró en la plataforma SonarCloud con el objetivo de analizar y detectar errores en el código.
 
 Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. El número de errores fue el siguiente:
 ![Errores en Sonar](https://drive.google.com/uc?id=1QyxofVHaiAy_9owduFmQ3QECQsQ9XcPl)
 
-
-Se decidió corregir los dos errores asignados a mi nombre.
+Como se puede observar, el número de errores es de 16, siendo 4 graves, 1 medio y 11 no tan graves.
+Para ello, se decidió corregir los dos errores asignados a mi nombre.
 ![Mis errores](https://drive.google.com/uc?id=1cGucvlrev3D-9KjOKOE-OycW-3e20XrI)
 
-Adicionalmente, se seleccionaron otros dos errores marcados como de alta gravedad (High Severity).
+Adicionalmente, se seleccionaron otros dos errores marcados de alta gravedad ("High").
 ![Errores en Sonar](https://drive.google.com/uc?id=1QyxofVHaiAy_9owduFmQ3QECQsQ9XcPl)
 
 En total, se abordaron cuatro errores para su corrección.
@@ -180,7 +183,7 @@ Tras solucionar cada error, se realizó el commit pertinente en la rama asignada
 
 ## Corrección de errores
 ### 1. Primer Error
-En la clase Displays_DA, se detectó un problema relacionado con comentarios faltantes. Para solucionarlo, se añadió un comentario explicativo que clarifica el propósito de la sección.
+En la clase Displays_DA, se detectó un problema relacionado con la falta de comentarios para tener más claro el código y que se pueda entender perfectamente. 
 
 **Error detectado:**  
 ![Error Inicial Displays_DA en Sonar](https://drive.google.com/uc?id=1kBbkThVTIqF4ZFprmFcGHwQdRg5VYgh0)
@@ -188,13 +191,15 @@ En la clase Displays_DA, se detectó un problema relacionado con comentarios fal
 ![Error Inicial Displays_DA en Sonar2](https://drive.google.com/uc?id=1UDuryO5oQcJnTvaPIfgYIBqlAopE9vT0)
 
 **Error en el Visual:**  
+Aquí se puede encontrar el error (falta de comentarios a la hora de implementar el código).
 ![Error Inicial Displays_DA en Visual](https://drive.google.com/uc?id=17k4AM-zL9bRmHTdEqajVRSQtIt0NhjQ6)
 
 **Solución implementada:**  
+Para solucionarlo, se añadió un comentario explicativo, en este caso el comentario añadido es "Clase para acceder a la tabla Display d ela base de datos".
 ![Error Corregido Displays_DA](https://drive.google.com/uc?id=1l_Oj-AHUc7pYKpmlGrWCkxGQX_NALMbX)
 
 ### 2. Segundo Error
-Se identificó que la variable id_usuario estaba declarada pero no utilizada en el código. Para corregirlo, se eliminó la declaración de esta variable.
+Se identificó que la variable "id_usuario" estaba declarada pero no utilizada en el código. 
 
 **Error detectado:**  
 ![Error Inicial Recomendaciones_DA1 en Sonar](https://drive.google.com/uc?id=1XfixZz1w0GcoBAy_h8aMYnXVAQ9jFim6)
@@ -202,37 +207,51 @@ Se identificó que la variable id_usuario estaba declarada pero no utilizada en 
 ![Error Inicial Recomendaciones_DA1 en Sonar2](https://drive.google.com/uc?id=1RJYA9AqYnsPj0QuVUxMmphpn5jNRv-0K)
 
 **Error en el Visual:**  
+Aquí se puede observar como se pasa por parámetro "id_usuario" pero no se utiliza.
 ![Error Inicial Recomendaciones_DA1 en Visual](https://drive.google.com/uc?id=1_nx4YG-vhNP7t7s-UhycD_gG3xyzwYIf)
 
 **Solución implementada:**  
+Para corregirlo, se eliminó ese parámetro.
 ![Error Corregido Recomendaciones_DA1](https://drive.google.com/uc?id=1AC-TGoBOpZ8GloB3EUVq5l_aCTvu9-p5)
 
 
 ### 3. Tercer Error
-Se detectó que se estaban importando módulos innecesarios en una clase. La solución consistió en eliminar las importaciones redundantes y conservar únicamente las que eran utilizadas.
-
+Se detectó que se estaban importando módulos innecesarios en una clase. 
 **Error detectado:**  
 ![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
 ![Error Inicial database_setup en Sonar2](https://drive.google.com/uc?id=1cLqrpmCPnXbKwFP2-SPrChpPPI0mFyhu)
 
-**Error en el Visual:**  
+**Error en el Visual:**
+Como se observa en el código del programa, se usa la sentencia "from sqlalchemy import *", en la que se utilizan todas las dependencias de sqlachemy.  
 ![Error Inicial database_setup en Visual](https://drive.google.com/uc?id=1Fo__CExr1srLFoCFdQv-nXLZuNknfa__)
 
 **Solución implementada:**  
+La solución consiste en eliminar "from sqlalchemy import *", y escribir en el código las que se utilizan únicamente.
 ![Error Corregido database_setup](https://drive.google.com/uc?id=1HDde1WKLOTEHgrKIkZPU9OG-AYG5LNr4)
 
 ### 4. Cuarto Error
-En la clase Base_Model, se encontró un operador lógico mal empleado (not). Se corrigió reemplazándolo por el operador de comparación !=.
+En la clase Base_Model, se encontró un operador lógico mal empleado ("not"). 
 
 **Error detectado:**  
 ![Error Inicial base_model_ en Sonar](https://drive.google.com/uc?id=1jSUTswm4cQlT_o_rUcmHAsGlTPHOA4cY)
 
 **Error en el Visual:**  
+Se observa como se está utilizando "not" en el código.
 ![Error Inicial base_model_ en Visual](https://drive.google.com/uc?id=1Ym3btVnQTW6x-iLoTRR0YeA4IgkLKSff)
 
 **Solución implementada:**  
+Se corrigió reemplazándolo por el operador de comparación "!=".
 ![Error Corregido base_model_](https://drive.google.com/uc?id=110H-XTE34yCAUOZOerwhHesyEAPptlOY)
+
+### Errores corregidos
+Para ver si se han corregido correctamente los errores, se comprueba en el SonarCloud si en vez de haber 16 errores, hay 12.
+![Errores corregidos](https://drive.google.com/uc?id=1CclMXCuoDLGhG0kDu5f6HVkvFgbEiHKz)
+
+Como se observa en la imagen, hay 12 errores, 2 graves y 10 no tan graves.
+De esta manera, los errores han sido corregidos correctamente.
+
+
 
 
 
