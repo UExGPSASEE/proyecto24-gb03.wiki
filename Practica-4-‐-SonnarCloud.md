@@ -176,9 +176,17 @@ Tras solucionar cada error, se realizó el commit pertinente en la rama asignada
 ### 1. Primer Error
 En la clase Displays_DA, se detectó un problema relacionado con comentarios faltantes. Para solucionarlo, se añadió un comentario explicativo que clarifica el propósito de la sección.
 
-Error detectado:
+**Error detectado:**  
+![Error Inicial Displays_DA en Sonar](https://drive.google.com/uc?id=1kBbkThVTIqF4ZFprmFcGHwQdRg5VYgh0)
 
-Solución implementada:
+![Error Inicial Displays_DA en Sonar2](https://drive.google.com/file/d/1UDuryO5oQcJnTvaPIfgYIBqlAopE9vT0/view?usp=drive_link)
+
+**Error en el Visual:**  
+
+![Error Inicial Displays_DA en Visual](https://drive.google.com/file/d/17k4AM-zL9bRmHTdEqajVRSQtIt0NhjQ6/view?usp=drive_link)
+
+**Solución implementada:**  
+![Error Corregido Displays_DA](https://drive.google.com/file/d/1l_Oj-AHUc7pYKpmlGrWCkxGQX_NALMbX/view?usp=drive_link)
 
 ### 2. Segundo Error
 Se identificó que la variable id_usuario estaba declarada pero no utilizada en el código. Para corregirlo, se eliminó la declaración de esta variable.
