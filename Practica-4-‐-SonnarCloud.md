@@ -218,12 +218,14 @@ Para corregirlo, se eliminó ese parámetro.
 ### 3. Tercer Error
  
 **Error detectado:**
+
 Se detectó que se estaban importando módulos innecesarios en una clase.  
 ![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
 ![Error Inicial database_setup en Sonar2](https://drive.google.com/uc?id=1cLqrpmCPnXbKwFP2-SPrChpPPI0mFyhu)
 
 **Error en el Visual:**
+
 Como se observa en el código del programa, se usa la sentencia "from sqlalchemy import *", en la que se utilizan todas las dependencias de sqlachemy.  
 ![Error Inicial database_setup en Visual](https://drive.google.com/uc?id=1Fo__CExr1srLFoCFdQv-nXLZuNknfa__)
 
