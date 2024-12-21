@@ -13,10 +13,10 @@
    2. [Incidencias a Corregir](#incidencias-a-corregir) 
    3. [Correcciones](#correcciones)
    4. [Resultado Final](#resultado-final)  
-3. [Componente de Interacción y Personalización](#Componente de Interacción y Personalización)  
-   1. [Introducción](#Introducción) 
-   2. [Creación de ramas](#Creación de ramas) 
-   3. [Corrección de errores](#Corrección de errores)
+3. [Componente de Interacción y Personalización](#Componente-de-Interacción-y-Personalización)  
+   1. [Introducción](#Breve-Introducción) 
+   2. [Creación de ramas](#Creación-de-ramas) 
+   3. [Corrección de errores](#Corrección-de-errores)
    4. [Resultado Final](#resultado-final)  
 
 
@@ -158,10 +158,9 @@ Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud 
 
 
 # Componente de Interacción y Personalización
-## Introducción
+## Breve Introducción
 Para esta práctica, se realizó un fork del proyecto principal de Interacción y Personalización. Este proyecto se configuró en la plataforma SonarCloud con el objetivo de analizar y detectar errores en el código.
 
-## Corrección de errores
 Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. De todos ellos:
 
 Se decidió corregir los dos errores asignados a mi nombre, Antonio Jesús Sánchez Gil.
@@ -172,29 +171,30 @@ En total, se abordaron cuatro errores para su corrección.
 Para gestionar el trabajo de manera ordenada, se añadieron cuatro subtareas en JIRA, cada una asociada a un error específico.
 Desde el entorno de desarrollo (Visual Studio Code), se crearon ramas correspondientes a cada subtarea.
 Tras solucionar cada error, se realizó el commit pertinente en la rama asignada y posteriormente se integró en la rama develop.
-Errores corregidos
-1. Primer Error
+
+## Corrección de errores
+### 1. Primer Error
 En la clase Displays_DA, se detectó un problema relacionado con comentarios faltantes. Para solucionarlo, se añadió un comentario explicativo que clarifica el propósito de la sección.
 
 Error detectado:
 
 Solución implementada:
 
-2. Segundo Error
+### 2. Segundo Error
 Se identificó que la variable id_usuario estaba declarada pero no utilizada en el código. Para corregirlo, se eliminó la declaración de esta variable.
 
 Error detectado:
 
 Solución implementada:
 
-3. Tercer Error
+### 3. Tercer Error
 Se detectó que se estaban importando módulos innecesarios en una clase. La solución consistió en eliminar las importaciones redundantes y conservar únicamente las que eran utilizadas.
 
 Error detectado:
 
 Solución implementada:
 
-4. Cuarto Error
+### 4. Cuarto Error
 En la clase Base_Model, se encontró un operador lógico mal empleado (not). Se corrigió reemplazándolo por el operador de comparación !=.
 
 Error detectado:
