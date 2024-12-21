@@ -14,7 +14,7 @@
    3. [Correcciones](#correcciones)
    4. [Resultado Final](#resultado-final)  
 3. [Componente de Interacción y Personalización](#Componente-de-Interacción-y-Personalización)  
-   1. [Introducción](#Breve-Introducción) 
+   1. [Breve Introducción](#Breve-Introducción) 
    2. [Creación de ramas](#Creación-de-ramas) 
    3. [Corrección de errores](#Corrección-de-errores)
    4. [Resultado Final](#resultado-final)  
@@ -161,10 +161,16 @@ Se han corregido las incidencias detectadas, y ahora el análisis de SonarCloud 
 ## Breve Introducción
 Para esta práctica, se realizó un fork del proyecto principal de Interacción y Personalización. Este proyecto se configuró en la plataforma SonarCloud con el objetivo de analizar y detectar errores en el código.
 
-Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. De todos ellos:
+Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. El número de errores fue el siguiente:
+![Errores en Sonar](https://drive.google.com/uc?id=1QyxofVHaiAy_9owduFmQ3QECQsQ9XcPl)
 
-Se decidió corregir los dos errores asignados a mi nombre, Antonio Jesús Sánchez Gil.
+
+Se decidió corregir los dos errores asignados a mi nombre.
+![Mis errores](https://drive.google.com/uc?id=1cGucvlrev3D-9KjOKOE-OycW-3e20XrI)
+
 Adicionalmente, se seleccionaron otros dos errores marcados como de alta gravedad (High Severity).
+![Errores en Sonar](https://drive.google.com/uc?id=1QyxofVHaiAy_9owduFmQ3QECQsQ9XcPl)
+
 En total, se abordaron cuatro errores para su corrección.
 
 ## Creación de ramas
