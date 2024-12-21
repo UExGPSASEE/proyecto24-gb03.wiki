@@ -190,23 +190,43 @@ En la clase Displays_DA, se detectó un problema relacionado con comentarios fal
 ### 2. Segundo Error
 Se identificó que la variable id_usuario estaba declarada pero no utilizada en el código. Para corregirlo, se eliminó la declaración de esta variable.
 
-Error detectado:
+**Error detectado:**  
+![Error Inicial Recomendaciones_DA1 en Sonar](https://drive.google.com/uc?id=1XfixZz1w0GcoBAy_h8aMYnXVAQ9jFim6)
 
-Solución implementada:
+![Error Inicial Recomendaciones_DA1 en Sonar2](https://drive.google.com/uc?id=1RJYA9AqYnsPj0QuVUxMmphpn5jNRv-0K)
+
+**Error en el Visual:**  
+![Error Inicial Recomendaciones_DA1 en Visual](https://drive.google.com/uc?id=1_nx4YG-vhNP7t7s-UhycD_gG3xyzwYIf)
+
+**Solución implementada:**  
+![Error Corregido Recomendaciones_DA1](https://drive.google.com/uc?id=1AC-TGoBOpZ8GloB3EUVq5l_aCTvu9-p5)
+
 
 ### 3. Tercer Error
 Se detectó que se estaban importando módulos innecesarios en una clase. La solución consistió en eliminar las importaciones redundantes y conservar únicamente las que eran utilizadas.
 
-Error detectado:
+**Error detectado:**  
+![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
-Solución implementada:
+![Error Inicial database_setup en Sonar2](https://drive.google.com/uc?id=1cLqrpmCPnXbKwFP2-SPrChpPPI0mFyhu)
+
+**Error en el Visual:**  
+![Error Inicial database_setup en Visual](https://drive.google.com/uc?id=1Fo__CExr1srLFoCFdQv-nXLZuNknfa__)
+
+**Solución implementada:**  
+![Error Corregido database_setup](https://drive.google.com/uc?id=1HDde1WKLOTEHgrKIkZPU9OG-AYG5LNr4)
 
 ### 4. Cuarto Error
 En la clase Base_Model, se encontró un operador lógico mal empleado (not). Se corrigió reemplazándolo por el operador de comparación !=.
 
-Error detectado:
+**Error detectado:**  
+![Error Inicial base_model_ en Sonar](https://drive.google.com/uc?id=1jSUTswm4cQlT_o_rUcmHAsGlTPHOA4cY)
 
-Solución implementada:
+**Error en el Visual:**  
+![Error Inicial base_model_ en Visual](https://drive.google.com/uc?id=1Ym3btVnQTW6x-iLoTRR0YeA4IgkLKSff)
+
+**Solución implementada:**  
+![Error Corregido base_model_](https://drive.google.com/uc?id=110H-XTE34yCAUOZOerwhHesyEAPptlOY)
 
 
 
