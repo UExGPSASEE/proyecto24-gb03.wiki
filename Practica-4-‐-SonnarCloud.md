@@ -177,9 +177,9 @@ Adicionalmente, se seleccionaron otros dos errores marcados de alta gravedad ("H
 En total, se abordaron cuatro errores para su corrección.
 
 ## Creación de ramas
-Para gestionar el trabajo de manera ordenada, se añadieron cuatro subtareas en JIRA, cada una asociada a un error específico.
+Para gestionar el trabajo de manera ordenada, se añadieron cuatro subtareas en JIRA asociadas a mi nombre (Francisco Moreno Vélez), cada una asociada a un error específico.
 Desde el entorno de desarrollo (Visual Studio Code), se crearon ramas correspondientes a cada subtarea.
-Tras solucionar cada error, se realizó el commit pertinente en la rama asignada y posteriormente se integró en la rama develop.
+Tras solucionar cada error, se realizó el commit pertinente en la rama asignada, y se realizaron los merge correspondientes.
 
 ## Corrección de errores
 ### 1. Primer Error 
@@ -201,7 +201,7 @@ Para solucionarlo, se añadió un comentario explicativo, en este caso el coment
 ### 2. Segundo Error
 
 **Error detectado:**  
-Se identificó que la variable "id_usuario" estaba declarada pero no utilizada en el código. 
+Se identificó en la clase Recomendaciones_DA en la función recomendaciones_aleatorias que la variable "id_usuario" estaba declarada pero no utilizada en el código. 
 ![Error Inicial Recomendaciones_DA1 en Sonar](https://drive.google.com/uc?id=1XfixZz1w0GcoBAy_h8aMYnXVAQ9jFim6)
 
 ![Error Inicial Recomendaciones_DA1 en Sonar2](https://drive.google.com/uc?id=1RJYA9AqYnsPj0QuVUxMmphpn5jNRv-0K)
@@ -219,7 +219,7 @@ Para corregirlo, se eliminó ese parámetro.
  
 **Error detectado:**
 
-Se detectó que se estaban importando módulos innecesarios en una clase.  
+Se detectó en data_base_setup que se estaban importando módulos innecesarios en una clase.  
 ![Error Inicial database_setup en Sonar](https://drive.google.com/uc?id=1W8oDEhRETcy3PsQ_s7cMg4Y0CJQvoEM4)
 
 ![Error Inicial database_setup en Sonar2](https://drive.google.com/uc?id=1cLqrpmCPnXbKwFP2-SPrChpPPI0mFyhu)
@@ -236,7 +236,7 @@ La solución consiste en eliminar "from sqlalchemy import *", y escribir en el c
 ### 4. Cuarto Error
 
 **Error detectado:**  
-En la clase Base_Model, se encontró un operador lógico mal empleado ("not"). 
+En base_model, en la función _ne_, se encontró un operador lógico mal empleado ("not"). 
 ![Error Inicial base_model_ en Sonar](https://drive.google.com/uc?id=1jSUTswm4cQlT_o_rUcmHAsGlTPHOA4cY)
 
 **Error en el Visual:**  
@@ -253,6 +253,10 @@ Para ver si se han corregido correctamente los errores, se comprueba en el Sonar
 
 Como se observa en la imagen, hay 12 errores, 2 graves y 10 no tan graves.
 De esta manera, los errores han sido corregidos correctamente.
+
+## Resultado de las ramas
+Como se puede observar, después de corregir cada error, se realizaba un commit para indicar que ya estaba solucionado el error. De tal manera, que el árbol de las ramas con sus respectivos commit que se ha creado ha sido el siguiente:
+![Ramas del árbol](https://drive.google.com/uc?id=1T6BhWJLlEy2MtMD-a9INKnQoTdSWXjUI)
 
 
 
