@@ -88,7 +88,7 @@ Para la gestión de las ramas en Git, se siguieron estos pasos:
 
 En la siguiente imagen se puede observar cómo quedó configurado el repositorio en *SourceTree*.  
 
- ![Archivo en Google Drive](https://drive.google.com/file/d/19nGj5Tyv26oFmaOF30wRPhGSmCKbBLev/view?usp=sharing)
+ [Archivo en Google Drive](https://drive.google.com/file/d/19nGj5Tyv26oFmaOF30wRPhGSmCKbBLev/view?usp=sharing)
 
 
 Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma persona (en este caso, yo mismo). Cada cambio fue probado y validado en su respectiva rama antes de integrarlo en la rama principal para garantizar su correcto funcionamiento.
