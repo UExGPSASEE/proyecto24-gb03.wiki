@@ -97,7 +97,7 @@ Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma per
 
 Por ultimo se indica los enlaces al repositorio donde se ha creado todos los commit y también la página de SonnarCube  
 
-## URL del trabajo
+## URL
 **Git:**
 https://github.com/Pitu6505/proyecto24-gb03-Contenido
 
