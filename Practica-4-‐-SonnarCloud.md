@@ -75,7 +75,8 @@ En el DAO de actores, algunos métodos carecían de comentarios explicativos sob
 
 En la configuración de la base de datos (*database setup*), se detectó que se importaron librerías completas (como `sqlalchemy`) en lugar de las específicas necesarias. Después de revisar el código completo, se identificaron las librerías concretas que se utilizaban y se ajustaron las importaciones.  
 
-  ![4º Resuelto](https://drive.google.com/uc?id=1orU6boqX3Ik7cJvZ2lgMXJ3qzL9L86d7)
+![Descripción de la imagen](https://drive.google.com/uc?id=19nGj5Tyv26oFmaOF30wRPhGSmCKbBLev)
+
 
 En la imagen se puede observar cómo solo se importan las librerías necesarias.  
 
