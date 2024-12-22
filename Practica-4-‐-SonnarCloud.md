@@ -88,11 +88,19 @@ Para la gestión de las ramas en Git, se siguieron estos pasos:
 
 En la siguiente imagen se puede observar cómo quedó configurado el repositorio en *SourceTree*.  
 
-  ![Foto SourceTree](https://drive.google.com/uc?id=1Hlpw1P60bxZF2PsrmoHxHcvTlm546xMx)
-
-Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma persona (en este caso, yo mismo). Cada cambio fue probado y validado en su respectiva rama antes de integrarlo en la rama principal para garantizar su correcto funcionamiento.  
+ ![Archivo en Google Drive](https://drive.google.com/file/d/19nGj5Tyv26oFmaOF30wRPhGSmCKbBLev/view?usp=sharing)
 
 
+Las últimas tareas, clasificadas como *FIX*, fueron realizadas por la misma persona (en este caso, yo mismo). Cada cambio fue probado y validado en su respectiva rama antes de integrarlo en la rama principal para garantizar su correcto funcionamiento.
+
+Por ultimo se indica los enlaces al repositorio donde se ha creado todos los commit y también la página de SonnarCube  
+
+## URL del trabajo
+**Git:**
+https://github.com/Pitu6505/proyecto24-gb03-Contenido
+
+**SonarCloud:**
+https://sonarcloud.io/project/overview?id=Pitu6505_proyecto24-gb03-Contenido
 
 
 
