@@ -278,7 +278,7 @@ O también sobre la evolución de la rama principal, en la que se observa que ha
 
 ## Resultado de las ramas
 Como se puede observar, después de corregir cada error, se realizaba un commit para indicar que ya estaba solucionado el error. De tal manera, que el árbol de las ramas con sus respectivos commit que se ha creado ha sido el siguiente:
-![Ramas del árbol](https://drive.google.com/file/d/1U_70pd3QlIeVTWKpoLwF3d0lR6IYngVD/view?usp=drive_link)
+![Ramas del árbol](https://drive.google.com/uc?id=1U_70pd3QlIeVTWKpoLwF3d0lR6IYngVD)
 
 ## URL del trabajo
 **SonarCloud:**
