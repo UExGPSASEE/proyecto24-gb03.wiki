@@ -17,7 +17,7 @@
    1. [Breve Introducción](#Breve-Introducción) 
    2. [Creación de ramas](#Creación-de-ramas) 
    3. [Corrección de errores](#Corrección-de-errores)
-   4. [Resultado Final](#resultado-final)  
+   4. [Resultado de las ramas](#Resultado-de-las-ramas)  
 
 
 
@@ -164,8 +164,9 @@ Este componente corre a cargo de Francisco Moreno Vélez
 ## Breve Introducción
 Para esta práctica, se realizó un fork del proyecto principal de Interacción y Personalización. Este proyecto se configuró en la plataforma SonarCloud con el objetivo de analizar y detectar errores en el código.
 
-Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. El número de errores fue el siguiente:
-![Errores en Sonar](https://drive.google.com/uc?id=1QyxofVHaiAy_9owduFmQ3QECQsQ9XcPl)
+Al ejecutar el análisis en SonarCloud, se identificó un listado de errores en el código. En total, el número de errores fue 16 (16 Issues):
+![Errores en Sonar](https://drive.google.com/uc?id=1YZatCzaCmS8jMSA_3NCcwT6lZGRYVZT3)
+
 
 Como se puede observar, el número de errores es de 16, siendo 4 graves, 1 medio y 11 no tan graves.
 Para ello, se decidió corregir los dos errores asignados a mi nombre.
@@ -180,6 +181,7 @@ En total, se abordaron cuatro errores para su corrección.
 Para gestionar el trabajo de manera ordenada, se añadieron cuatro subtareas en JIRA asociadas a mi nombre (Francisco Moreno Vélez), cada una asociada a un error específico.
 Desde el entorno de desarrollo (Visual Studio Code), se crearon ramas correspondientes a cada subtarea.
 Tras solucionar cada error, se realizó el commit pertinente en la rama asignada, y se realizaron los merge correspondientes.
+Una vez corregido los errores, se verá el resultado de las ramas (al final del apartado de Interacción Y Personalización, en [Resultado de las ramas](#Resultado-de-las-ramas))
 
 ## Corrección de errores
 ### 1. Primer Error 
@@ -254,11 +256,24 @@ Para ver si se han corregido correctamente los errores, se comprueba en el Sonar
 Como se observa en la imagen, hay 12 errores, 2 graves y 10 no tan graves.
 De esta manera, los errores han sido corregidos correctamente.
 
+Otra manera de verlo sería desde el inicio del proyecto.
+![Vista errores corregidos](https://drive.google.com/uc?id=1MAn3Kty3SDhxRo1WO_Ef5im4Il92-MLW)
+
+
+O también sobre la evolución de la rama principal, en la que se observa que hay 4 errores menos (12 Issues).
+![Vista errores corregidos2](https://drive.google.com/uc?id=10CtEG3ohtuouaV2GHLT0MjWGGiHeSCzF)
+
+
 ## Resultado de las ramas
 Como se puede observar, después de corregir cada error, se realizaba un commit para indicar que ya estaba solucionado el error. De tal manera, que el árbol de las ramas con sus respectivos commit que se ha creado ha sido el siguiente:
 ![Ramas del árbol](https://drive.google.com/uc?id=1T6BhWJLlEy2MtMD-a9INKnQoTdSWXjUI)
 
+## URL del trabajo
+**Git:**
+https://sonarcloud.io/project/overview?id=Frann06_proyecto24-gb03-InteraccionYPersonalizacion
 
+**SonarCloud:**
+https://github.com/Frann06/proyecto24-gb03-InteraccionYPersonalizacion
 
 
 
