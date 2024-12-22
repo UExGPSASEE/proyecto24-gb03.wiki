@@ -281,10 +281,10 @@ Como se puede observar, después de corregir cada error, se realizaba un commit 
 ![Ramas del árbol](https://drive.google.com/uc?id=1T6BhWJLlEy2MtMD-a9INKnQoTdSWXjUI)
 
 ## URL del trabajo
-**Git:**
+**SonarCloud:**
 https://sonarcloud.io/project/overview?id=Frann06_proyecto24-gb03-InteraccionYPersonalizacion
 
-**SonarCloud:**
+**Git:**
 https://github.com/Frann06/proyecto24-gb03-InteraccionYPersonalizacion
 
 
