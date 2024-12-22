@@ -269,7 +269,7 @@ Como se observa en la imagen, hay 12 errores, 2 graves y 10 no tan graves.
 De esta manera, los errores han sido corregidos correctamente.
 
 Otra manera de verlo sería desde el inicio del proyecto.
-![Vista errores corregidos](https://drive.google.com/uc?id=1MAn3Kty3SDhxRo1WO_Ef5im4Il92-MLW)
+![Vista errores corregidos](https://drive.google.com/uc?id=1zy-HxTVRdSq5-fOkAzGBRuhP6ZrS7pkc)
 
 
 O también sobre la evolución de la rama principal, en la que se observa que hay 4 errores menos (12 Issues).
